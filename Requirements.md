@@ -1,5 +1,5 @@
 # User stories
 
-| # | Title | Description | Note |
-| - | ----- | ----------- | ---- |
-| 1 |  |  |  |
+| # | Title | Description | Priority | Note |
+| - | ----- | ----------- | -------- | ---- |
+| 1 |  |  |  |  |
