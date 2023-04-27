@@ -6,4 +6,4 @@
 | 2 | Filter games by platform | As a user, I want to be able to filter games by platform so that I can only see games that are compatible with my console | Must have | |
 | 3 | Filter games by price | As a user, I want to be able to filter games by price so that I can rent games within my budget | Should have | |
 | 4 | Filter games by genre | As a user, I want to be able to filter games by genre so that I can find games that suite my preferences | Should have | |
-| 5 | Game's flatfrom | As a user, I want to be able to see the platform that the game is available on so that I can know if it will work on my device | | 
+| 5 | Game's flatform | As a user, I want to be able to see the platform that the game is available on so that I can know if it will work on my device | | 
