@@ -16,3 +16,4 @@
 | 12 | Add to wish list | As a user, I want to be able to add games to my wish list so that I can easily find them later or get notified when they are on sales | Should have | |
 | 13 | See delivery method| As a user, I want to be able to see the delivery options for the console so that I can choose the most convenient one. | Should have | |
 | 14 | See estimated delivery time | As a user, I want to be able to see the estimated delivery time for each game so that I can plan my rental accordingly | Should have | |
+| 15 | Redemption programs | As a user, I want to earn points every time I make a purchase so that I can redeem them for other products. | Should have ||
