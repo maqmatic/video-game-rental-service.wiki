@@ -1,7 +1,6 @@
 Welcome to the video-games-rental-service wiki!
 
-# Background & Strategic fit
-(Khảo sát hiện trạng?)
+# Overview
 
 # Our team
 * Mai Anh Quân - 21520411
