@@ -1,6 +1,20 @@
-Welcome to the video-games-rental-service wiki!
+# Introduction
+## What is [app-name]?
+## How does it work?
 
-# Overview
+# Why rent video games?
+There are many reasons why people still rent video games instead of buying them digitally/physically:
+* Some people prefer to rent games because it allows to try it out first to see whether they like it or not.
+* Others may not have enough money to buy the game on release, because they could cost up to $70 these days, so they prefer to rent it instead.
+* Players can get bored at the game after just a few days, therefore renting can save you lots of money if the game does not meet your expectations (which is not common nowadays).
+* Additionally, some people may not have access to high-speed internet or may not have enough storage on their devices to download large games.
+
+### References
+* https://www.streetdirectory.com/travel_guide/125657/gaming/reasons_to_rent_video_games_and_where_to_do_so.html
+* https://www.reddit.com/r/xboxone/comments/7ar1y2/is_there_a_reason_why_we_cant_rent_games_digitally/
+
+# Other video game rental services
+* https://www.gamefly.com/
 
 # Our team
 * Mai Anh Quân - 21520411
