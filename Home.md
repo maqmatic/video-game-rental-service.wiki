@@ -9,7 +9,7 @@ There are many reasons why people still rent video games instead of buying them 
 * Players can get bored at the game after just a few days, therefore renting can save you lots of money if the game does not meet your expectations (which is not common nowadays).
 * Additionally, some people may not have access to high-speed internet or may not have enough storage on their devices to download large games.
 
-### References
+### Sources
 * https://www.streetdirectory.com/travel_guide/125657/gaming/reasons_to_rent_video_games_and_where_to_do_so.html
 * https://www.reddit.com/r/xboxone/comments/7ar1y2/is_there_a_reason_why_we_cant_rent_games_digitally/
 
