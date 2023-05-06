@@ -1,6 +1,5 @@
-# Introduction
-## What is [app-name]?
-## How does it work?
+# What is [app-name]?
+#How does it work?
 _How can i rent games ?_
 
 Browse and Select Games: Users can browse through a catalog of available games on the website and select the ones they are interested in renting.
