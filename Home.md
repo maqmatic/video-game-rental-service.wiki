@@ -2,6 +2,7 @@
 ## What is [app-name]?
 ## How does it work?
 _How can i rent games ?_
+
 Browse and Select Games: Users can browse through a catalog of available games on the website and select the ones they are interested in renting.
 
 Create an Account: Users will typically need to create an account on the website in order to rent games. This may involve providing personal information such as name, email address, and payment information.
