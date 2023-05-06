@@ -1,8 +1,10 @@
 # What is [service-name]?
 
-[service-name] is a subscription service that lets you rent games by mail. With thousands of titles on many platforms (Xbox, PS5, PS4, Switch...) to choose from, you can rent new and used video games without worrying about any late fees. 
+[service-name] is a subscription service that lets you rent games by mail. With thousands of titles on many platforms (Xbox, PS5, PS4, Switch...) to choose from, you can rent new and used video games without worrying about any late fees. If you like your rented game, you can choose to keep it for a low, pre-owned price.
 
 # How does it work?
+
+
 
 # Why rent video games?
 There are many reasons why people still rent video games instead of buying them digitally/physically:
