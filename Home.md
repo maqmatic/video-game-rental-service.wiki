@@ -1,11 +1,17 @@
 # What is [service-name]?
 
-[service-name] is a subscription service that lets you rent games by mail. With thousands of titles on many platforms (Xbox, PS5, PS4, Switch...) to choose from, you can rent new and used video games without worrying about any late fees. If you like your rented game, you can choose to keep it for a low, pre-owned price.
+[service-name] is a subscription service that lets you rent games by mail. With thousands of titles on many platforms (Xbox, PS5, PS4, Switch...) to choose from, you can rent new and used video games without worrying about any late fees. You can return them for free or buy them at a discounted price.
 
 # How does it work?
 
+You can from thousands of titles and rank them in your queue. [service-name] will send you the games based on your preference and availability.
 
+The rental process is simple: you browse through the selection of games on the website (you can search for a title or filter by your preferences) and add the ones you want to your queue. [service-name] will then send you the first available title(s) from your queue.
 
+The shipping process is fast and free, with most shipments arriving within 2-4 business days.
+
+When you're done with a game, simply place it back in its pre-paid shipping envelope and mail it back to [service-name]. [service-name] will receive it and send you the next available title(s) from your queue.
+ 
 # Why rent video games?
 There are many reasons why people still rent video games instead of buying them digitally/physically:
 * Some people prefer to rent games because it allows to try it out first to see whether they like it or not.
