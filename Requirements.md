@@ -24,7 +24,9 @@
 ## Managing account
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | See rental history | As a user, I want to be able to see my rental history (games rented and returned) so that I can keep track of my rentals and avoid renting a game twice | Must have | |
+| 1 | See subscription plans | As a user, I want to be able to see the details of different subscription plans so that I can choose the most suitable plan depending on my needs | Must have|
+| 2 | Cancel subscription | As a user, I want to be able to cancel my subscription so that I don't lose money when I no longer use the service | Must have | |
+| 3 | See rental history | As a user, I want to be able to see my rental history (games rented and returned) so that I can keep track of my rentals and avoid renting a game twice | Must have | |
 
 ## Points system
 | # | Title | Description | Priority | Note |
