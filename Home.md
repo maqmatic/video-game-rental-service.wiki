@@ -29,5 +29,5 @@ There are many reasons why people still rent video games instead of buying them 
 # Our team
 * Mai Anh Quân - 21520411
 * Đỗ Thành Nhân - 21522400
-* 
+* Lê Văn Quân - 21522491
 * 
