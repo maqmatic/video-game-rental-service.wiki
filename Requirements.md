@@ -39,4 +39,8 @@
 | 1 | See preview of games | As a user, I want to be able to see screenshots and videos of games so that I can get a better idea of what the game is like. |  Should have|  |
 | 2 | See the release date of games | As a user, I want to be able to see the release date of games so that I can find new games to rent. |  Should have |  |
 | 3 | See the system requirements for games | As a user, I want to be able to see the system requirements for games so that I can make sure my computer or console can run them. | Should have | |
-| 4 | See  | 
+| 4 | See the ESRB rating of games | As a user, I want to be able to see the ESRB rating of games so that I can make sure they are appropriate for me or my children. | Should have | |
+| 5 | See the length of games | As a user, I want to be able to see the length of games so that I can plan how long it will take me to complete them. | Should have | |
+| 6 | See the number of players supported | As a user, I want to be able to see the number of players supported by games so that I can find games that I can play with my friends. | Should have | |
+| 7 | See the developer and publisher | As a user, I want to be able to see the developer and publisher of games so that I can find games from my favorite studios. | Should have | |
+
