@@ -36,5 +36,5 @@
 # To Add
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | See preview of games | As a gamer, I want to be able to see screenshots and videos of games so that I can get a better idea of what the game is like. |  Should have|  |
-| 2 |  |  |  |  |
+| 1 | See preview of games | As a user, I want to be able to see screenshots and videos of games so that I can get a better idea of what the game is like. |  Should have|  |
+| 2 | See the release date of games | As a user, I want to be able to see the release date of games so that I can find new games to rent. |  Should have |  |
