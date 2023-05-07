@@ -38,7 +38,7 @@
 ## Points system
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | Redemption programs | As a user, I want to earn points every time I make a purchase so that I can redeem them for other products. | Should have | |
+| 1 | Redemption programs | As a user, I want to earn points every time I rent a game so that I can use the accumulated points to rent other games | Should have | |
 
 # To Add
 | # | Title | Description | Priority | Note |
