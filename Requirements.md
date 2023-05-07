@@ -34,4 +34,5 @@
 # To Add
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 |  |  |  |  |
+| 1 | See preview of games | As a gamer, I want to be able to see screenshots and videos of games so that I can get a better idea of what the game is like. |  Should have|  |
+| 2 |  |  |  |  |
