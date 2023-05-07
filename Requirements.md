@@ -43,4 +43,10 @@
 | 5 | See the length of games | As a user, I want to be able to see the length of games so that I can plan how long it will take me to complete them. | Should have | |
 | 6 | See the number of players supported | As a user, I want to be able to see the number of players supported by games so that I can find games that I can play with my friends. | Should have | |
 | 7 | See the developer and publisher | As a user, I want to be able to see the developer and publisher of games so that I can find games from my favorite studios. | Should have | |
+| 8 | Create an account | As a user, I want to be able to create an account so that I can rent games. | Must have | |
+| 9 | Log in and Log out | As a user, I want to be able to log in and out of my account so that I can access my rental history. | Must have | |
+| 10 | Update account infor | As a user, I want to be able to update my account information so that my rental history is accurate. | Should have | |
+| 11 | Unlimited time game rental | As a user, I want to be able to rent games for as long as I need them so that I can take my time playing through them. | Should have | |
+| 12 | Easily to return games | As a user, I want to be able to easily return games when I’m done with them so that I don’t have to worry about late fees. | Must have | |
+
 
