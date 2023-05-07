@@ -10,7 +10,10 @@
 | 5 | See game rental price | As a user, I want to be able to see the rental price for each game so that I can compare prices and choose the best deals | Must have | |
 | 6 | See game status | As a user, I want to be able to see the availability of each game (rented out or available) so that I can plan my rental accordingly | Must have | |
 | 7 | See reviews and ratings | As a user, I want to be able to see reviews and ratings for games so that I can make an informed decision about which game to rent | Should have | |
-| 8 | Add games to favorites | As a user, I want to be able to add games to my wish list so that I can easily find them later or get notified when they are on sales | Should have | |
+| 8 | See trailers and screenshots | As a user, I want to be able to see screenshots and trailers of the selected video game so that I can get a better idea of what the game is like. | Should have | |
+| 9 | See the release date | As a user, I want to be able to see the release date of games so that I can plan my rental accordingly | Should have | |
+| 10 | See the system requirements | As a user, I want to be able to see the system requirements for games so that I can make sure my computer or console can run them. | Should have | |
+| 11 | Add games to favorites | As a user, I want to be able to add games to my wish list so that I can easily find them later or get notified when they are on sales | Should have | |
 
 ## Renting games
 | # | Title | Description | Priority | Note |
@@ -39,9 +42,6 @@
 # To Add
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | See preview of games | As a user, I want to be able to see screenshots and videos of games so that I can get a better idea of what the game is like. | Should have | |
-| 2 | See the release date of games | As a user, I want to be able to see the release date of games so that I can find new games to rent. |  Should have |  |
-| 3 | See the system requirements for games | As a user, I want to be able to see the system requirements for games so that I can make sure my computer or console can run them. | Should have | |
 | 4 | See the ESRB rating of games | As a user, I want to be able to see the ESRB rating of games so that I can make sure they are appropriate for me or my children. | Should have | |
 | 5 | See the length of games | As a user, I want to be able to see the length of games so that I can plan how long it will take me to complete them. | Should have | |
 | 6 | See the number of players supported | As a user, I want to be able to see the number of players supported by games so that I can find games that I can play with my friends. | Should have | |
