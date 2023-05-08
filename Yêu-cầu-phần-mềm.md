@@ -1,9 +1,9 @@
 # User stories
 
 ## Browsing games
-| # | Title | Description | Priority | Note |
+| # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | Search for games by title | As a user, I want to be able to search for games by title so that I can find the game I'm looking for quickly | Must have | |
+| 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | |
 | 2 | Filter games by platform | As a user, I want to be able to filter games by platform (Xbox, PS5, PS4, Switch…) so that I can only see games that are compatible with my console | Must have | |
 | 3 | Filter games by price | As a user, I want to be able to filter games by price so that I can rent games within my budget | Must have | |
 | 4 | Filter games by genre | As a user, I want to be able to filter games by genre so that I can find games that suite my preferences | Must have | |
