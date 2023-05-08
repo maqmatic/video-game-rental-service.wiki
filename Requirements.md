@@ -41,6 +41,7 @@
 | - | ----- | ----------- | -------- | ---- |
 | 1 | Redemption programs | As a user, I want to earn points every time I rent a game so that I can use the accumulated points to rent other games | Should have | |
 
+<!--
 # To Add
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
@@ -49,5 +50,5 @@
 | 6 | See the number of players supported | As a user, I want to be able to see the number of players supported by games so that I can find games that I can play with my friends. | Should have | |
 | 11 | Unlimited time game rental | As a user, I want to be able to rent games for as long as I need them so that I can take my time playing through them. | Should have | |
 | 12 | Easily to return games | As a user, I want to be able to easily return games when I’m done with them so that I don’t have to worry about late fees. | Must have | |
-
+-->
 
