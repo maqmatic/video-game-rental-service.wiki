@@ -28,7 +28,7 @@
 | 5 | See estimated delivery time | As a user, I want to be able to see the estimated delivery time for each game so that I can plan my rental accordingly | Should have | |
 -->
 
-## Tài khoản khách hàng
+## Quản lý tài khoản
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
 | 1 | Tạo tài khoản | Với tư cách là khách hàng, tôi muốn có thể tạo tài khoản để tôi có thể bắt đầu thuê games | Phải có | |
