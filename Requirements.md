@@ -39,7 +39,7 @@
 ## Points system
 | # | Title | Description | Priority | Note |
 | - | ----- | ----------- | -------- | ---- |
-| 1 | Redemption programs | As a user, I want to earn points every time I rent a game so that I can use the accumulated points to rent other games | Should have | |
+| 1 | Earn points for every game rented | As a user, I want to earn points every time I rent a game so that I can use the accumulated points to rent other games | Should have | |
 
 <!--
 # To Add
