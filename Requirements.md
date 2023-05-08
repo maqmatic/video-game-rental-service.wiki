@@ -48,5 +48,6 @@
 | 6 | See the number of players supported | As a user, I want to be able to see the number of players supported by games so that I can find games that I can play with my friends. | Should have | |
 | 11 | Unlimited time game rental | As a user, I want to be able to rent games for as long as I need them so that I can take my time playing through them. | Should have | |
 | 12 | Easily to return games | As a user, I want to be able to easily return games when I’m done with them so that I don’t have to worry about late fees. | Must have | |
+| 13 | Remove games from favorite list | As a user, I want to remove games from my favorite list so that I don't have to receive sales information from games I am not into. | Should have | |
 
 
