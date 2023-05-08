@@ -2,20 +2,20 @@
 
 ## Browsing games
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
-| - | ----- | ----------- | -------- | ---- |
+| - | ------- | ----- | -------------- | ------- |
 | 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | |
-| 2 | Filter games by platform | As a user, I want to be able to filter games by platform (Xbox, PS5, PS4, Switch…) so that I can only see games that are compatible with my console | Must have | |
-| 3 | Filter games by price | As a user, I want to be able to filter games by price so that I can rent games within my budget | Must have | |
-| 4 | Filter games by genre | As a user, I want to be able to filter games by genre so that I can find games that suite my preferences | Must have | |
-| 5 | See game rental price | As a user, I want to be able to see the rental price for each game so that I can compare prices and choose the best deals | Must have | |
-| 6 | See game status | As a user, I want to be able to see the availability of each game (rented out or available) so that I can plan my rental accordingly | Must have | |
-| 7 | See reviews and ratings | As a user, I want to be able to see reviews and ratings for games so that I can make an informed decision about which game to rent | Should have | |
-| 8 | See trailers and screenshots | As a user, I want to be able to see screenshots and trailers of the selected video game so that I can get a better idea of what the game is like. | Should have | |
-| 9 | See the developer and publisher | As a user, I want to be able to see the developer and publisher of the selected game so that I can make assumptions about the quality of the game | Should have | |
-| 10 | See the release date | As a user, I want to be able to see the release date of games so that I can plan my rental accordingly | Should have | |
-| 11 | See the system requirements | As a user, I want to be able to see the system requirements for games so that I can make sure my computer or console can run them. | Should have | |
-| 12 | Add games to favorites | As a user, I want to be able to add games to my favorites so that I can easily find them later or get notified when they are on sales | Should have | |
-| 13 | Remove games from favorites | As a user, I want to be able to remove games from my favorites so that I don't have to receive notificaitons from games I am no longer interested in | Should have | |
+| 2 | Lọc game theo nền tảng | Với tư cách là khách hàng, tôi muốn có thể lọc game theo từng nền tảng (Xbox, PS5, PS4, Switch…) để tôi có thể xem những game chạy được trên console của tôi | Phải có | |
+| 3 | Lọc game theo giá | Với tư cách là khách hàng, tôi muốn có thể lọc game theo giá để tôi có thể chọn thuê những game trong tầm kinh phí của tôi | Phải có | |
+| 4 | Lọc game theo thể loại | Với tư cách là khách hàng, tôi muốn có thể lọc game theo thể loại để tôi có thể tìm và thuê những game thuộc thể loại yêu thích của tôi | Phải có | |
+| 5 | Xem giá thuê game | Với tư cách là khách hàng, tôi muốn có thể xem giá thuê cho từng game để tôi có thể so sánh và đưa ra lựa chọn tốt nhất | Phải có | |
+| 6 | Xem trạng thái của game | Với tư cách là khách hàng, tối muốn có thể xem trạng thái của game (hết hay còn) để tôi có thể lên kế hoạch thuê phù hợp | Phải có | |
+| 7 | Xem đánh giá và xếp hạng | Với tư cách là khách hàng, tôi muốn có thể xem đánh giá và xếp hạng của game để tôi có thể đưa ra quyết định có nên thuê hay không | Nên có | |
+| 8 | Xem trailers giới thiệu và ảnh chụp trong game | Với tư cách là khách hàng, tôi muốn có thể xem trailers và ảnh chụp trong game để tôi có thể hiểu rõ hơn về game tôi đang xem | Nên có | |
+| 9 | Xem nhà phát triển và nhà phát hành | Với tư cách là khách hàng, tôi muốn có thể xem nhà phát triển và nhà phát hành của game để tôi có thể đoán được chất lượng của game đó | Nên có | |
+| 10 | Xem ngày phát hành | Với tư cách là khách hàng, tôi muốn có thể xem ngày phát hành của game để tôi có thể lên kế hoạch thuê cho phù hợp | Nên có | |
+| 11 | Xem yêu cầu hệ thống của game | Với tư cách là khách hàng, tôi muốn có thể xem yêu cầu hệ thống của game để tôi có thể đảm bảo máy tính hoặc console của tôi có thể chạy được nó | Nên có | |
+| 12 | Thêm games vào mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể thêm games vào mục yêu thích để tôi có thể dễ dàng tìm lại chúng và nhận thông báo khi chúng đang giảm giá | Nên có | |
+| 13 | Xóa games khỏi mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể xóa games khỏi mục yêu thích để khổng phải nhận thông báo về chúng khi tôi không còn quan tâm nữa | Nên có | |
 
 ## Renting games
 | # | Title | Description | Priority | Note |
