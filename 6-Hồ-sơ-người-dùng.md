@@ -35,8 +35,4 @@ Bên cạnh đó, phía dưới cùng có nút đăng xuất tài khoản, Khi n
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/496f51fd-3799-4fae-9a75-e23fef656738)
 
-Khi ấn vào nút "Chỉnh sửa" người dùng có thể thay đổi thông tin cá nhân của mình, khi chỉnh sửa xong thông tin, người dùng có thể aassn nút "Lưu thay đổi" nếu muốn lưu lại chỉnh sửa hoặc ấn nút "Hủy" để giữ nguyên thông tin cá nhân
-
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/5b391ee8-d193-498c-9958-4280bd43c4da)
-
 
