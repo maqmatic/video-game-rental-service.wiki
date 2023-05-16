@@ -2,26 +2,26 @@
 
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
-| 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | |
-| 2 | Lọc game theo nền tảng | Với tư cách là khách hàng, tôi muốn có thể lọc game theo từng nền tảng (Xbox, PS5, PS4, Switch…) để tôi có thể xem những game chạy được trên console của tôi | Phải có | |
-| 3 | Lọc game theo giá | Với tư cách là khách hàng, tôi muốn có thể lọc game theo giá để tôi có thể chọn thuê những game trong tầm kinh phí của tôi | Phải có | |
-| 4 | Lọc game theo thể loại | Với tư cách là khách hàng, tôi muốn có thể lọc game theo thể loại để tôi có thể tìm và thuê những game thuộc thể loại yêu thích của tôi | Phải có | |
-| 5 | Xem giá thuê game | Với tư cách là khách hàng, tôi muốn có thể xem giá thuê cho từng game để tôi có thể so sánh và đưa ra lựa chọn tốt nhất | Phải có | |
-| 6 | Xem trạng thái của game | Với tư cách là khách hàng, tối muốn có thể xem trạng thái của game (hết hay còn) để tôi có thể lên kế hoạch thuê phù hợp | Phải có | |
-| 7 | Xem đánh giá và xếp hạng | Với tư cách là khách hàng, tôi muốn có thể xem đánh giá và xếp hạng của game để tôi có thể đưa ra quyết định có nên thuê hay không | Nên có | |
-| 8 | Xem trailers giới thiệu và ảnh chụp trong game | Với tư cách là khách hàng, tôi muốn có thể xem trailers và ảnh chụp trong game để tôi có thể hiểu rõ hơn về game tôi đang xem | Nên có | |
-| 9 | Xem nhà phát triển và nhà phát hành | Với tư cách là khách hàng, tôi muốn có thể xem nhà phát triển và nhà phát hành của game để tôi có thể đoán được chất lượng của game đó | Nên có | |
-| 10 | Xem ngày phát hành | Với tư cách là khách hàng, tôi muốn có thể xem ngày phát hành của game để tôi có thể lên kế hoạch thuê cho phù hợp | Nên có | |
-| 11 | Xem yêu cầu hệ thống của game | Với tư cách là khách hàng, tôi muốn có thể xem yêu cầu hệ thống của game để tôi có thể đảm bảo máy tính hoặc console của tôi có thể chạy được nó | Nên có | |
-| 12 | Thêm games vào mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể thêm games vào mục yêu thích để tôi có thể dễ dàng tìm lại chúng và nhận thông báo khi chúng đang giảm giá | Nên có | |
-| 13 | Xóa games khỏi mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể xóa games khỏi mục yêu thích để khổng phải nhận thông báo về chúng khi tôi không còn quan tâm nữa | Nên có | |
-| 14 | Thuê nhiều game cùng lúc | Với tư cách là khách hàng, tôi muốn có thể thuê nhiều game cùng lúc (có giới hạn số lượng) để có thể tiết kiệm thời gian và chi phí thuê | Nên có | |
-| 15 | Xem và xác nhận thông tin đơn hàng | Với tư cách là khách hàng, tôi muốn xem và xác nhận thông tin của đơn hàng bao gồm giá thuê (có tính thuế), ngày hẹn nhận và tiền ship (nếu có) để tôi có thể chuẩn bị trước | Phải có | |
-| 16 | Hủy đơn hàng | Với tư cách là khách hàng, tôi muốn có thể hủy đơn hàng của tôi trước ngày hẹn để tôi có thể sửa lại kế hoạch cho phù hợp | Phải có | |
-| 17 | Tạo tài khoản | Với tư cách là khách hàng, tôi muốn có thể tạo tài khoản để tôi có thể bắt đầu thuê games | Phải có | |
-| 18 | Đăng nhập và đăng xuất | Với tư cách là khách hàng, tôi muốn có thể đăng nhập vào tài khoản và đăng xuất để tôi có thể dễ dàng kiểm soát tài khoản của tôi | Phải có | |
-| 19 | Cập nhật thông tin tài khoản | Với tư cách là khách hàng, tôi muốn có thể cập nhật thông tin tài khoản của tôi để tôi có thể dễ dàng cập nhật khi có sự thay đổi | Phải có | |
-| 20 | Xem lịch sử thuê game | Với tư cách là khách hàng, tôi muốn có thể xem lịch sử thuê game của tôi (bao gồm những game đã thuê và đã trả) để tôi có thể theo dõi và tránh việc thuê lại games đã từng thuê | Phải có | |
+| 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | Trang Games |
+||Sắp xếp theo tiêu chí|Như một người dùng, tôi muốn có thể sắp xếp danh sách các tựa game theo nhiều tiêu chí khác nhau, bao gồm các game nổi bật, mới, sắp ra mắt. | Phải có | Trang Games |
+| 2 | Lọc game theo nền tảng | Với tư cách là khách hàng, tôi muốn có thể lọc game theo từng nền tảng (Xbox, PS5, PS4, Switch…) để tôi có thể xem những game chạy được trên console của tôi | Phải có | Trang lọc |
+| 3 | Lọc game theo giá | Với tư cách là khách hàng, tôi muốn có thể lọc game theo giá để tôi có thể chọn thuê những game trong tầm kinh phí của tôi | Phải có | Trang lọc |
+| 4 | Lọc game theo thể loại | Với tư cách là khách hàng, tôi muốn có thể lọc game theo thể loại để tôi có thể tìm và thuê những game thuộc thể loại yêu thích của tôi | Phải có | Trang lọc |
+| 5 | Xem giá thuê game | Với tư cách là khách hàng, tôi muốn có thể xem giá thuê cho từng game để tôi có thể so sánh và đưa ra lựa chọn tốt nhất | Phải có | Chi tiết |
+| 6 | Xem trạng thái của game | Với tư cách là khách hàng, tối muốn có thể xem trạng thái của game (hết hay còn) để tôi có thể lên kế hoạch thuê phù hợp | Phải có | Chi tiết |
+| 7 | Xem đánh giá và xếp hạng | Với tư cách là khách hàng, tôi muốn có thể xem đánh giá và xếp hạng của game để tôi có thể đưa ra quyết định có nên thuê hay không | Nên có | Chi tiết |
+| 8 | Xem trailers giới thiệu và ảnh chụp trong game | Với tư cách là khách hàng, tôi muốn có thể xem trailers và ảnh chụp trong game để tôi có thể hiểu rõ hơn về game tôi đang xem | Nên có | Chi tiết |
+| 9 | Xem nhà phát triển và nhà phát hành | Với tư cách là khách hàng, tôi muốn có thể xem nhà phát triển và nhà phát hành của game để tôi có thể đoán được chất lượng của game đó | Nên có | Chi tiết |
+| 10 | Xem ngày phát hành | Với tư cách là khách hàng, tôi muốn có thể xem ngày phát hành của game để tôi có thể lên kế hoạch thuê cho phù hợp | Nên có |  Chi tiết|
+| 11 | Xem yêu cầu hệ thống của game | Với tư cách là khách hàng, tôi muốn có thể xem yêu cầu hệ thống của game để tôi có thể đảm bảo máy tính hoặc console của tôi có thể chạy được nó | Nên có | Chi tiết |
+| 12 | Thêm games vào mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể thêm games vào mục yêu thích để tôi có thể dễ dàng tìm lại chúng và nhận thông báo khi chúng đang giảm giá | Nên có | Chi tiết |
+| 13 | Xóa games khỏi mục yêu thích | Với tư cách là khách hàng, tôi muốn có thể xóa games khỏi mục yêu thích để khổng phải nhận thông báo về chúng khi tôi không còn quan tâm nữa | Nên có | Trang game yêu thích |
+| 15 | Xem và xác nhận thông tin đơn hàng | Với tư cách là khách hàng, tôi muốn xem và xác nhận thông tin của đơn hàng bao gồm giá thuê (có tính thuế), ngày hẹn nhận và tiền ship (nếu có) để tôi có thể chuẩn bị trước | Phải có | Trang hợp đồng thuê |
+| 16 | Hủy đơn hàng | Với tư cách là khách hàng, tôi muốn có thể hủy đơn hàng của tôi trước ngày hẹn để tôi có thể sửa lại kế hoạch cho phù hợp | Phải có | Trang hợp đồng thuê |
+| 17 | Tạo tài khoản | Với tư cách là khách hàng, tôi muốn có thể tạo tài khoản để tôi có thể bắt đầu thuê games | Phải có | Đăng ký |
+| 18 | Đăng nhập | Với tư cách là khách hàng, tôi muốn có thể đăng nhập vào tài khoản để tôi có thể dễ dàng kiểm soát tài khoản của tôi | Phải có | Đăng nhập |
+| 19 | Cập nhật thông tin tài khoản | Với tư cách là khách hàng, tôi muốn có thể cập nhật thông tin tài khoản của tôi để tôi có thể dễ dàng cập nhật khi có sự thay đổi | Phải có | Trang thông tin người dùng |
+| 20 | Xem lịch sử thuê game | Với tư cách là khách hàng, tôi muốn có thể xem lịch sử thuê game của tôi (bao gồm những game đã thuê và đã trả) để tôi có thể theo dõi và tránh việc thuê lại games đã từng thuê | Phải có | Trang lịch sử thuê game |
 
 # User stories - Quản lý
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
