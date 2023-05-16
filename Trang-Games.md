@@ -1,9 +1,20 @@
-# Giao diện trang Games
+# Thiết kế giao diện trang Games
 
-![games](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0ca82882-a388-4e28-af2e-8403f978f89b)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0ca82882-a388-4e28-af2e-8403f978f89b)
 
-Giao diện trang games bao gồm các thành phần: 
-* [Thanh điều hướng trang sản phẩm]()
-* [Banner quảng cáo]()
-* [Khu vực hiển thị game]()
-* [Chân trang]() 
+# Các thành phần chính: 
+## [Thanh điều hướng trang games]()
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ca0b9a60-74b1-47c1-9a7f-7f83a10fd420)
+
+## [Banners]()
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/9a824640-a921-4ebb-a640-e73a407dd94f)
+
+## [Khu vực hiển thị game]()
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/3caeffe2-9e2a-450f-83f2-1ab007bfd683)
+
+## [Chân trang]() 
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ff578998-64e4-474d-a006-2d4e6be6382c)
