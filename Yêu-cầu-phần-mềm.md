@@ -2,8 +2,18 @@
 
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
+||Giới thiệu trang web|Như một người dùng mới, tôi muốn được chào đón trên homepage và được giới thiệu về các tính năng và dịch vụ của trang web để có thể hiểu và sử dụng trang web một cách dễ dàng và nhanh chóng.|Nên có|Trang chủ|
+||Đăng nhập trên trang chủ|Như một người dùng chưa đăng nhập, tôi muốn thấy một nút đăng nhập rõ ràng và dễ tìm trên homepage để có thể truy cập vào tài khoản của mình và quản lý thông tin cá nhân.|Phải có|Trang chủ|
+||Đăng kí trên trang chủ|Như một người dùng mới, tôi muốn thấy các tùy chọn đăng ký hoặc tạo tài khoản mới rõ ràng và dễ tìm trên homepage để có thể đăng ký và truy cập vào tài khoản của mình.|Nên có|Trang chủ|
+||Lọc game trên trang chủ|Như một người dùng, tôi muốn có thể dễ dàng truy cập vào trang lọc game từ homepage để có thể tìm kiếm trò chơi yêu thích của mình.|Nên có|Trang chủ|
+||Footer|Như một người dùng, tôi muốn thấy các liên kết quan trọng như trang về chúng tôi, trang liên hệ và trang hỗ trợ khách hàng, được đặt ở footer để có thể truy cập nhanh chóng.|Nên có|Trang chủ|
+||Đăng nhập từ trang sản phẩm|Như một người dùng chưa đăng nhập tôi muốn có một liên kết chuyển hướng đến trang đăng nhập để có thể đăng nhập vào tài khoản của mình|Phải có|Trang Games|
+||Banner quảng cáo|Như một người dùng, tôi muốn có thể thấy banner quảng cáo trên trang chủ để có thể biết được các thông tin mới nhất về game.|Phải có|Trang Games|
 | 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | Trang Games |
-||Sắp xếp theo tiêu chí|Như một người dùng, tôi muốn có thể sắp xếp danh sách các tựa game theo nhiều tiêu chí khác nhau, bao gồm các game nổi bật, mới, sắp ra mắt. | Phải có | Trang Games |
+||Hiển thị game|Như một người dùng, tôi muốn có thể xem thông tin cơ bản về các tựa game trong danh sách, bao gồm hình ảnh, tiêu đề để có thể đánh giá và chọn lựa game phù hợp.| Phải có|Trang Games|
+||Xem chi tiết game|Như một người dùng, tôi muốn có thể nhấp vào các tựa game trong danh sách để xem thông tin chi tiết về từng tựa game|Phải có|Trang Games|
+||Hiển thị game theo tiêu chí|Như một người dùng, tôi muốn có thể sắp xếp danh sách các tựa game theo nhiều tiêu chí khác nhau, bao gồm các game nổi bật, mới, sắp ra mắt. | Phải có | Trang Games |
+||Liên kế tất cả Game|Như một người dùng, tôi muốn có một tùy chọn để xem tất cả các game có sẵn trên trang sản phẩm để có thể duyệt qua danh sách đầy đủ của các game.|Phải có|Trang Games|
 | 2 | Lọc game theo nền tảng | Với tư cách là khách hàng, tôi muốn có thể lọc game theo từng nền tảng (Xbox, PS5, PS4, Switch…) để tôi có thể xem những game chạy được trên console của tôi | Phải có | Trang lọc |
 | 3 | Lọc game theo giá | Với tư cách là khách hàng, tôi muốn có thể lọc game theo giá để tôi có thể chọn thuê những game trong tầm kinh phí của tôi | Phải có | Trang lọc |
 | 4 | Lọc game theo thể loại | Với tư cách là khách hàng, tôi muốn có thể lọc game theo thể loại để tôi có thể tìm và thuê những game thuộc thể loại yêu thích của tôi | Phải có | Trang lọc |
@@ -26,8 +36,12 @@
 # User stories - Quản lý
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
-| 1 | Thêm, xóa và sửa game trong database | Với tư cách là quản lý, tôi muốn có khả năng thêm, xòa và sửa các thông tin của game trong database để tôi có thể điều chinh sao cho phù hợp với các thông tin mới nhất cũng như tình trạng kho game của tôi | Phải có | |
-| 2 | Tìm kiếm game theo tiêu đề và mô tả | Với tư cách là quản lý, tôi muốn có khả năng tìm kiếm game theo tiêu đề và mô tả để tôi có thể nhanh chóng tìm và quản lý game đó | Phải có | |
+||Xem danh sách game|Như một admin, tôi muốn có khả năng xem danh sách các game có sẵn trong hệ thống để kiểm tra số lượng, trạng thái và thông tin liên quan.| Phải có| Quản lí game|
+| 1 | Thêm, xóa và sửa game trong database | Với tư cách là quản lý, tôi muốn có khả năng thêm, xòa và sửa các thông tin của game trong database để tôi có thể điều chinh sao cho phù hợp với các thông tin mới nhất cũng như tình trạng kho game của tôi | Phải có | Quản lí game|
+||Chỉnh sửa thông tin chi tiết| Như một admin, tôi muốn có khả năng chỉnh sửa thông tin chi tiết của game, bao gồm tên, mô tả, hình ảnh và giá cả, để đảm bảo thông tin được cập nhật và chính xác.|Phải có|Quản lí game|
+| 2 | Tìm kiếm game theo tiêu đề và mô tả | Với tư cách là quản lý, tôi muốn có khả năng tìm kiếm game theo tiêu đề và mô tả để tôi có thể nhanh chóng tìm và quản lý game đó | Phải có |Quản lí game |
+||Xem danh sách game|Như một admin, tôi muốn có khả năng xem danh sách các game có sẵn trong hệ thống để kiểm tra số lượng, trạng thái và thông tin liên quan.|Phải có|Quản lí game|
+||Lọc game|Như một admin, tôi muốn có khả năng lọc game theo các tiêu chí như thể loại, hãng phát hành,...Để tìm kiếm game theo yêu cầu và tiêu chí cụ thể.|Phải có|Quản lí game|
 | 2 | Truy xuất thông tin tài khoản người dùng trong database | Với tư cách là quản lý, tôi muốn có thể truy xuất thông tin của tất cả tài khoản của người dùng trong database để tôi có thể thuận tiện hơn trong việc quản lý người dùng | Phải có | |
 | 3 | Thay đổi tình trạng hợp đồng thuê | Với tư cách là quản lý, tôi phải có khả năng thay đổi tình trạng của hợp đồng dựa trên thực tế để tối có thể chủ động hơn trong việc quản lý bên cạnh những cơ chế tự động | Phải có | |
 | 4 | Tự động cập nhật tình trạng hợp đồng | Với tư cách là quản lý, tối muốn hệ thống có cơ chế tự động thay đổi tình trạng hợp động (ví dụ đang chờ => đã hủy) để tôi có thể tiết kiệm được thời gian xử lý các hợp đồng | Phải có | |
