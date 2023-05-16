@@ -7,7 +7,7 @@
 * ### [Thanh liên kết nhanh]()
 * ### [Khung giới thiệu phụ]()
 * ### [Chân trang]()
-## [Trang sản phẩm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-s%E1%BA%A3n-ph%E1%BA%A9m)
+## [Trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-s%E1%BA%A3n-ph%E1%BA%A9m)
 * ### [Thanh điều hướng trang sản phẩm]()
 * ### [Banner quảng cáo]()
 * ### [khu vực hiển thị game]()
