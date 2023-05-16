@@ -6,3 +6,4 @@
 * ### [Khung giới thiệu chính]()
 * ### [Thanh liên kết nhanh]()
 * ### [Khung giới thiệu phụ]()
+## [Trang sản phẩm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-s%E1%BA%A3n-ph%E1%BA%A9m)
