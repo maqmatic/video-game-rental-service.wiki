@@ -3,7 +3,7 @@
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0ca82882-a388-4e28-af2e-8403f978f89b)
 
 # Các thành phần chính: 
-## [Thanh điều hướng trang games]()
+## [Thanh điều hướng trang games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng-trang-Games)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ca0b9a60-74b1-47c1-9a7f-7f83a10fd420)
 
