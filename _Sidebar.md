@@ -9,6 +9,6 @@
 * ### [Chân trang]()
 ## [Trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games)
 * ### [Thanh điều hướng trang Games]()
-* ### [Banner quảng cáo]()
+* ### [Khu vực banner game]()
 * ### [khu vực hiển thị game]()
 * ### [Chân trang]()
