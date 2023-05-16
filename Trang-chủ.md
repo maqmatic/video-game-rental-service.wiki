@@ -11,7 +11,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/511f380d-9130-4dec-ba24-bee97fa7aef9)
 
-* ## [Khu vực liên kết nhanh]()
+* ## [Khu vực liên kết nhanh](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-li%C3%AAn-k%E1%BA%BFt-nhanh)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/e068e639-ac27-4256-ba75-eec551c5b0a6)
 
