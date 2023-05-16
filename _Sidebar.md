@@ -4,7 +4,7 @@
 ## [Trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7)
 * ### [Thanh điều hướng trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
 * ### [Khu vực giới thiệu](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-gi%E1%BB%9Bi-thi%E1%BB%87u)
-* ### [Thanh liên kết nhanh]()
+* ### [Khu vực liên kết nhanh]()
 * ### [Khu vực giới thiệu chi tiết]()
 * ### [Chân trang]()
 ## [Trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games)
