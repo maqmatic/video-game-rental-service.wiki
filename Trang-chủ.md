@@ -7,7 +7,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/8ac6ead5-69c0-432e-b219-38646b9b6977)
 
-* ## [Khu vực giới thiệu]()
+* ## [Khu vực giới thiệu](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-gi%E1%BB%9Bi-thi%E1%BB%87u)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/511f380d-9130-4dec-ba24-bee97fa7aef9)
 
