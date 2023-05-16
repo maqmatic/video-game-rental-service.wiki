@@ -3,7 +3,7 @@
 ## [Yêu cầu phần mềm](https://github.com/qvan7um/video-game-rental-service/wiki/Y%C3%AAu-c%E1%BA%A7u-ph%E1%BA%A7n-m%E1%BB%81m)
 ## [Trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7)
 * ### [Thanh điều hướng trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
-* ### [Khu vực giới thiệu]()
+* ### [Khu vực giới thiệu](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-gi%E1%BB%9Bi-thi%E1%BB%87u)
 * ### [Thanh liên kết nhanh]()
 * ### [Khu vực giới thiệu chi tiết]()
 * ### [Chân trang]()
