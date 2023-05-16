@@ -7,7 +7,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/8ac6ead5-69c0-432e-b219-38646b9b6977)
 
-* ## [Phần giới thiệu chính]()
+* ## [Khu vực giới thiệu]()
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/511f380d-9130-4dec-ba24-bee97fa7aef9)
 
@@ -15,7 +15,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/e068e639-ac27-4256-ba75-eec551c5b0a6)
 
-* ## [Phần giới thiệu phụ]()
+* ## [Khu vực giới thiệu chi tiết]()
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/d8657f29-00b8-4be2-a183-85ad60443b8c)
 
