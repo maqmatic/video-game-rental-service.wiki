@@ -9,7 +9,7 @@
 * ### Khu vực giới thiệu chi tiết
 * ### Chân trang
 ## [Trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games)
-* ### [Thanh điều hướng trang Games]()
+* ### [Thanh điều hướng trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng-trang-Games)
 * ### [Khu vực banner game]()
 * ### [khu vực hiển thị game]()
 * ### Chân trang
