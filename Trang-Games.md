@@ -11,7 +11,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/9a824640-a921-4ebb-a640-e73a407dd94f)
 
-## [Khu vực hiển thị game]()
+## [Khu vực hiển thị game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Khu-v%E1%BB%B1c-hi%E1%BB%87n-th%E1%BB%8B-game)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/3caeffe2-9e2a-450f-83f2-1ab007bfd683)
 
