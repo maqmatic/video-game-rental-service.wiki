@@ -7,7 +7,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ca0b9a60-74b1-47c1-9a7f-7f83a10fd420)
 
-## [Khu vực banner game]()
+## [Khu vực banner game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Khu-v%E1%BB%B1c-banner-game)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/9a824640-a921-4ebb-a640-e73a407dd94f)
 
