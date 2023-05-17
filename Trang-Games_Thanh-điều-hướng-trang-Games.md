@@ -25,5 +25,5 @@ Trang web sẽ hiện thị 3 kết quả tốt nhất trực tiếp phía dư�
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/abdfeaf9-09d4-457c-a91a-f0cba177dab9)
 
-Khi click vào biểu tượng user, người dùng sẽ được dẫn tới [trang đăng nhập]() (Nếu chưa đăng nhập) hoặc [trang thông tin người dùng]() nếu chưa đăng nhập
+Khi click vào biểu tượng user, người dùng sẽ được dẫn tới [trang đăng nhập]() (Nếu chưa đăng nhập) hoặc [trang thông tin người dùng]() (nếu đã đăng nhập)
 
