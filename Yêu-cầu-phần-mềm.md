@@ -2,13 +2,13 @@
 
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
-||Giới thiệu trang web|Như một người dùng mới, tôi muốn được chào đón trên homepage và được giới thiệu về các tính năng và dịch vụ của trang web để có thể hiểu và sử dụng trang web một cách dễ dàng và nhanh chóng.|Nên có|Trang chủ|
-||Đăng nhập trên trang chủ|Như một người dùng chưa đăng nhập, tôi muốn thấy một nút đăng nhập rõ ràng và dễ tìm trên homepage để có thể truy cập vào tài khoản của mình và quản lý thông tin cá nhân.|Phải có|Trang chủ|
-||Đăng kí trên trang chủ|Như một người dùng mới, tôi muốn thấy các tùy chọn đăng ký hoặc tạo tài khoản mới rõ ràng và dễ tìm trên homepage để có thể đăng ký và truy cập vào tài khoản của mình.|Nên có|Trang chủ|
-||Lọc game trên trang chủ|Như một người dùng, tôi muốn có thể dễ dàng truy cập vào trang lọc game từ homepage để có thể tìm kiếm trò chơi yêu thích của mình.|Nên có|Trang chủ|
-||Footer|Như một người dùng, tôi muốn thấy các liên kết quan trọng như trang về chúng tôi, trang liên hệ và trang hỗ trợ khách hàng, được đặt ở footer để có thể truy cập nhanh chóng.|Nên có|Trang chủ|
-||Đăng nhập từ trang sản phẩm|Như một người dùng chưa đăng nhập tôi muốn có một liên kết chuyển hướng đến trang đăng nhập để có thể đăng nhập vào tài khoản của mình|Phải có|Trang Games|
-||Banner quảng cáo|Như một người dùng, tôi muốn có thể thấy banner quảng cáo trên trang chủ để có thể biết được các thông tin mới nhất về game.|Phải có|Trang Games|
+| | Giới thiệu trang web | Với tư cách khách hàng mới, tôi muốn được chào bằng một trang chủ và được giới thiệu ngắn gọn về dịch vụ của trang web để tôi có thể hiểu và sử dụng trang web một cách dễ dàng và nhanh chóng | Phải có | Trang chủ |
+| | Đăng nhập ở trang chủ | Với tư cách là khách hàng, tôi muốn có thể đăng nhập trực tiếp trên trang chủ để tôi có thể truy cập vào tài khoản của mình và quản lý thông tin cá nhân một cách nhanh chóng | Phải có | Trang chủ |
+| | Đăng kí trên trang chủ | Với tư cách là khách hàng mới, tôi muốn có thể đăng ký tài khoản mới trực tiếp trên trang chủ để tôi có thể bắt đầu thuê game một cách nhanh chóng | Phải có | Trang chủ |
+| | Liên kết nhanh đến danh sách game | Với tư cách là khách hàng, tôi muốn có thể xem các game trên các nền tảng và những game phổ biến nhất hay sắp ra hoặc mới ra mắt trực tiếp từ trang chủ để tôi không phải tốn công sức tự tìm và lọc game | Nên có | Trang chủ |
+| |Footer|Như một người dùng, tôi muốn thấy các liên kết quan trọng như trang về chúng tôi, trang liên hệ và trang hỗ trợ khách hàng, được đặt ở footer để có thể truy cập nhanh chóng.|Nên có|Trang chủ|
+| |Đăng nhập từ trang sản phẩm|Như một người dùng chưa đăng nhập tôi muốn có một liên kết chuyển hướng đến trang đăng nhập để có thể đăng nhập vào tài khoản của mình|Phải có|Trang Games|
+| |Banner quảng cáo|Như một người dùng, tôi muốn có thể thấy banner quảng cáo trên trang chủ để có thể biết được các thông tin mới nhất về game.|Phải có|Trang Games|
 | 1 | Tìm kiếm game theo tiêu đề | Với tư cách là khách hàng, tôi muốn có thể tìm kiếm game theo tiêu đề để có thể tìm thấy game tôi muốn thuê một cách nhanh chóng | Phải có | Trang Games |
 ||Hiển thị game|Như một người dùng, tôi muốn có thể xem thông tin cơ bản về các tựa game trong danh sách, bao gồm hình ảnh, tiêu đề để có thể đánh giá và chọn lựa game phù hợp.| Phải có|Trang Games|
 ||Xem chi tiết game|Như một người dùng, tôi muốn có thể nhấp vào các tựa game trong danh sách để xem thông tin chi tiết về từng tựa game|Phải có|Trang Games|
