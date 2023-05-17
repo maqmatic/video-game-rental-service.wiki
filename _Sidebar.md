@@ -15,7 +15,7 @@
 * ### Chân trang
 ## Trang tìm kiếm game
 ## Trang thông tin game
-## Trang biểu mẫu thuê game
+## Trang thuê game
 ## Trang đăng ký tài khoản
-## Biểu mẫu đăng nhập
+## Form đăng nhập
 ## Trang quản lý game
