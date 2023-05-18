@@ -11,6 +11,8 @@ Các thành phần trên thanh điều hướng bao gồm:
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/cecb8a62-fbed-4919-8569-1a41e9a41ded)
 
+Khi nhấn vào logo GameRental thì sẽ được chuyển về [trang dashboard]().
+
 # Liên kết trang dashboard
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/5c683ce3-f051-483e-882c-93497fe8235e)
