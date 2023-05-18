@@ -25,7 +25,7 @@
 * ## Manager
   * ### Trang dashboard
   * ### [Trang quản lý game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game)
-    * Thành điều hướng
+    * [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Qu%E1%BA%A3n-l%C3%BD_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
     * Khu vực tìm kiếm, lọc và sắp xếp game
     * Khu vực danh sách game và các thao tác quản lý
   * ### Trang quản lý tài khoản
