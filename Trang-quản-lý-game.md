@@ -7,7 +7,7 @@ Các thành phần chính bao gồm:
 * Khu tìm kiếm, lọc và sắp xếp game
 * Khu vực danh sách game và các thao tác quản lý
 
-# Thanh điều hướng
+# [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Qu%E1%BA%A3n-l%C3%BD_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/989a0b32-9bd4-41e9-afbc-c4a73d48e5c4)
 
