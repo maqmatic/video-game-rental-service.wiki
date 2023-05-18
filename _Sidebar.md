@@ -29,6 +29,7 @@
   * ### Trang thuê game
   * ### Trang đăng ký
   * ### Form đăng nhập
+  * ### Trang hồ sơ
 
 * ## Admin
   * ### Trang dashboard
