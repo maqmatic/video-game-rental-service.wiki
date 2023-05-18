@@ -1,0 +1,26 @@
+# Thiết kế giao diện trang quản lý game
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/656c451f-cba6-4ead-a508-fa2679aa0ef3)
+
+Các thành phần chính bao gồm:
+* Thanh điều hướng
+* Khu tìm kiếm, lọc và sắp xếp game
+* Khu vực danh sách game và các thao tác quản lý
+
+# Thanh điều hướng
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/989a0b32-9bd4-41e9-afbc-c4a73d48e5c4)
+
+# Khu tìm kiếm, lọc và sắp xếp game
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/6f732d1b-eb17-4086-a6f3-d47b2465210a)
+
+# Khu vực danh sách game và các thao tác quản lý
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/85788839-37a0-4749-b6c6-33713c35b8c0)
+
+## Highlight selection
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/66fa6b89-0662-44a6-ac72-9dd148d0bf6b)
+
+
