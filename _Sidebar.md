@@ -22,7 +22,7 @@
   * ### Trang đăng ký tài khoản
   * ### Form đăng nhập
 
-* ## Manager
+* ## Admin
   * ### Trang dashboard
   * ### [Trang quản lý game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game)
     * [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Qu%E1%BA%A3n-l%C3%BD_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
