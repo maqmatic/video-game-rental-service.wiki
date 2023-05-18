@@ -11,7 +11,7 @@ Các thành phần ở khu vực hiện thị game bao gồm:
 
 # Danh sách các game được gán thẻ
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/2abc2844-805e-46a6-ac2b-78bf32466853)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/51881bbc-e430-452a-a307-e560c186087c)
 
 Các danh sách này là danh sách nằm ngang và có thể biểu thị tối đa là 24 thẻ game.
 
@@ -19,7 +19,7 @@ Các danh sách này là danh sách nằm ngang và có thể biểu thị tối
 
 # Thẻ game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/6775639d-aeec-4a4c-be01-95b51630032f)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/55147042-7026-4551-89db-abffc884747d)
 
 Các thành phần trên thẻ game bao gồm:
 * Thumbnail game
