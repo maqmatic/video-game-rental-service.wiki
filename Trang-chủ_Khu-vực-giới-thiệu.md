@@ -9,4 +9,4 @@ Các thành phần ở khu vực giới thiệu bao gồm:
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/98000350-81ba-4bc4-a58b-b4695d9ef061)
 
-Khi nhấn vào nút "Bắt đầu thuê" sẽ được chuyển sang trang [đăng ký]().
+Khi nhấn vào nút "Bắt đầu thuê" sẽ được chuyển sang [trang đăng ký]().
