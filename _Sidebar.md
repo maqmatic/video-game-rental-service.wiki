@@ -23,6 +23,9 @@
   * ### Form đăng nhập
 
 * ## Manager
+  * ### Trang dashboard
   * ### Trang quản lý game
+  * ### Trang quản lý tài khoản
+  * ### Trang quản lý đơn đặt hàng và hợp đồng cho thuê
 
 # API
