@@ -16,7 +16,7 @@ Các thành phần chính bao gồm:
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/6f732d1b-eb17-4086-a6f3-d47b2465210a)
 
-# Khu vực danh sách game
+# [Khu vực danh sách game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Khu-v%E1%BB%B1c-danh-s%C3%A1ch-game)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b5dad8fb-1c21-437d-8389-ac88954137f6)
 
