@@ -21,7 +21,7 @@ Các thành phần chính bao gồm:
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/70019e08-1165-4207-869e-c04ff81485aa)
 
-Khi nhấn chọn 1 item trong danh sách game, nó sẽ được highlight:
+Khi nhấn chọn 1 item trong danh sách người dùng, nó sẽ được highlight:
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0a52942a-903f-402e-9084-fd3cd1e892cb)
 
