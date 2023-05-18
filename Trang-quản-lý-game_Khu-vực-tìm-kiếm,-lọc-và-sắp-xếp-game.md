@@ -4,7 +4,7 @@ Các thành phần ở khu vực này bao gồm:
 * Thanh tìm kiếm
 * Thanh lọc
 * Thanh sắp xếp
-* Khu vực hiển thị các thẻ lọc
+* Khu vực hiển thị các nhãn lọc
 
 # Thanh tìm kiếm
 
@@ -21,23 +21,30 @@ Các thành phần ở khu vực này bao gồm:
 
 <img src="https://github.com/qvan7um/video-game-rental-service/assets/108073174/9d4ba569-93cd-4777-b67e-3635da2a4e11" width="200" />
 
-Khi nhấn vào thanh "Lọc" một menu sẽ hiện ra bên dưới thanh (như hình), menu sẽ gồm các mục như:
-* Nền tảng
-* Thể loại
-* Nhà phát hành
-* ...
+* Khi nhấn vào thanh "Lọc" một menu sẽ hiện ra bên dưới thanh (như hình), menu sẽ gồm các mục như:
+  * Nền tảng
+  * Thể loại
+  * Nhà phát hành
+  * ...
 
-### Menu con của các mục
+### Danh sách các nhãn lọc tương ứng với các mục
 
-Khi nhấn chọn 1 trong các mục trong menu đó, một menu con bao gồm các thẻ lọc của mục đó sẽ xuất hiện. Ví dụ, nếu nhấn chọn thể loại:
+* Khi nhấn chọn 1 trong các mục trong menu đó, một danh sách bao gồm các nhãn lọc tướng ứng với mục đó sẽ xuất hiện. Ví dụ, nếu nhấn chọn mục thể loại, danh sách các nhãn lọc bao gồm các thể loại:
 
 <img src="https://github.com/qvan7um/video-game-rental-service/assets/108073174/a2b1c0fb-0b8f-43b4-a03e-20061ab17b40" width="400" />
+
+# Khu vực hiển thị các nhãn lọc
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/43c68ffd-9e78-4763-bef2-450402d4225c)
+
+Các nhãn lọc sau khi được chọn sẽ được hiển thị ở đây.
+
+Các game có thuộc tính khớp với các nhãn lọc này sẽ được hiển thị trong [danh sách game]().
 
 # Thanh sắp xếp
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b1458408-688c-4670-944e-e625227d55c8)
 
-# Khu vực hiển thị các thẻ lọc
+Khi nhấn chọn thanh sắp xếp, một menu bao gồm các lựa chọn để sắp xếp theo sẽ xuất hiện bên dưới:
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/43c68ffd-9e78-4763-bef2-450402d4225c)
-
+<img src="https://github.com/qvan7um/video-game-rental-service/assets/108073174/21f14198-515b-43a4-8942-88b28dba8d6f" width="400" />
