@@ -1,6 +1,6 @@
 # Thiết kế giao diện
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/c01d5b1a-a76b-4088-80e6-8e9af7eb238f)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/702c1bb8-e2a3-4852-9a43-5c11bf4d9c5f)
 
 # Các thành phần chính
 * ## [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
@@ -17,7 +17,7 @@
 
 * ## Khu vực giới thiệu chi tiết
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/d8657f29-00b8-4be2-a183-85ad60443b8c)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/d257b77d-f41e-4d67-a21a-4d6cb8e510bd)
 
 * ## Chân trang
 
