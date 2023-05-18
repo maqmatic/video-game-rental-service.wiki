@@ -21,7 +21,7 @@ Có 2 cách để tìm kiếm game:
 
 ## Danh sách gợi ý game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/cd89a9ba-6181-4ee6-a01e-8cd88736ae90)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/78854ca4-4f90-4379-b45f-c2e39e2d617b)
 
 Khi nhập từ khóa vào thanh tìm kiếm, hệ thống sẽ truy xuất database để tìm tất cả các game có tiêu đề khớp với từ khóa và hiển thị trong sách danh sách gợi ý (như hình trên):
 * Các thông tin game hiển thị trong danh sách bao gồm:
