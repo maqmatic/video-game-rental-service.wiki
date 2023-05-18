@@ -1,14 +1,10 @@
-Khi chưa chọn item trong danh sách, chỉ có thể thấy được nút "Thêm"
+Khi chưa chọn item trong danh sách:
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/85788839-37a0-4749-b6c6-33713c35b8c0)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b5dad8fb-1c21-437d-8389-ac88954137f6)
 
-Khi đã nhấn chọn một item trong danh sách, có thể thấy thêm được các nút "Chi tiết", "Sửa" và "Xóa"
+Khi đã nhấn chọn một item trong danh sách:
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/66fa6b89-0662-44a6-ac72-9dd148d0bf6b)
-
-Các thành phần ở khu vực này bao gồm:
-* Danh sách game
-* Khu vực các thao tác quản lý
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/10eb0011-a6ac-440f-9be4-4e21fa3c392b)
 
 # Danh sách game
 * Các item được hiển thị trong danh sách sẽ bao gồm các thuộc tính:
