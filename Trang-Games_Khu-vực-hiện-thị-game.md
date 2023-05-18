@@ -1,7 +1,7 @@
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/3caeffe2-9e2a-450f-83f2-1ab007bfd683)
 
 Các thành phần ở khu vực hiện thị game bao gồm:
-* Các danh sách các game có gán thẻ là:
+* Các danh sách các game có gán nhãn là:
   * Nổi bật
   * Mới
   * Sắp ra mắt
