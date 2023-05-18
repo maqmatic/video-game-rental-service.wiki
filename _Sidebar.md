@@ -19,7 +19,7 @@
   * ### Trang tìm kiếm game
   * ### Trang thông tin game
   * ### Trang thuê game
-  * ### Trang đăng ký tài khoản
+  * ### Trang đăng ký
   * ### Form đăng nhập
 
 * ## Admin
