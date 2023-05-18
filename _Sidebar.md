@@ -29,6 +29,6 @@
     * [Khu vực tìm kiếm, lọc và sắp xếp game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Khu-v%E1%BB%B1c-t%C3%ACm-ki%E1%BA%BFm,-l%E1%BB%8Dc-v%C3%A0-s%E1%BA%AFp-x%E1%BA%BFp-game)
     * Khu vực danh sách game và các thao tác quản lý
   * ### Trang quản lý tài khoản
-  * ### Trang quản lý đơn đặt hàng và hợp đồng cho thuê
+  * ### Trang quản lý hợp đồng thuê game
 
 # API
