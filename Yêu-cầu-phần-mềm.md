@@ -2,7 +2,7 @@
 
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
-| | Giới thiệu trang web | Với tư cách khách hàng mới, tôi muốn được chào bằng một trang chủ và được giới thiệu ngắn gọn về dịch vụ của trang web để tôi có thể hiểu và sử dụng trang web một cách dễ dàng và nhanh chóng | Phải có | Trang chủ |
+| | Giới thiệu dịch vụ | Với tư cách khách hàng mới, tôi muốn được chào bằng một trang chủ và được giới thiệu ngắn gọn về dịch vụ của trang web để tôi có thể hiểu và sử dụng trang web một cách dễ dàng và nhanh chóng | Phải có | Trang chủ |
 | | Đăng nhập ở trang chủ | Với tư cách là khách hàng, tôi muốn có thể đăng nhập trực tiếp trên trang chủ để tôi có thể truy cập vào tài khoản của mình và quản lý thông tin cá nhân một cách nhanh chóng | Phải có | Trang chủ |
 | | Đăng kí trên trang chủ | Với tư cách là khách hàng mới, tôi muốn có thể đăng ký tài khoản mới trực tiếp trên trang chủ để tôi có thể bắt đầu thuê game một cách nhanh chóng | Phải có | Trang chủ |
 | | Liên kết nhanh đến danh sách game | Với tư cách là khách hàng, tôi muốn có thể xem các game trên các nền tảng và những game phổ biến nhất hay sắp ra hoặc mới ra mắt trực tiếp từ trang chủ để tôi không phải tốn công sức tự tìm và lọc game | Nên có | Trang chủ |
