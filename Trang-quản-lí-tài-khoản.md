@@ -19,7 +19,7 @@ Các thành phần chính bao gồm:
 
 # [Khu vực danh sách người dùng]()
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/70019e08-1165-4207-869e-c04ff81485aa)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/a05ca468-53f1-4dd2-86c3-50d77f49bb91)
 
 Khi nhấn chọn 1 item trong danh sách người dùng, nó sẽ được highlight:
 
