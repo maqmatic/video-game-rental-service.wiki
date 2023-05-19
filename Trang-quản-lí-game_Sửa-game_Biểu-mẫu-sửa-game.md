@@ -51,3 +51,8 @@ Trang web sẽ hiển thị một biểu mẩu để Admin có thể thực hi�
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/ea823baf-2575-4e58-af05-68a7701ec22c)
 
+Sau khi đã thực hiện xong việc chỉnh sửa, Admin có thể click vào nút "Xác nhận" để hệ thống lưu thay đổi, hoặc ấn "Hủy" để hoàn tác những thay đổi vừa thực hiện 
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/2f645954-998e-4eea-a631-c2d585231541)
+
+
