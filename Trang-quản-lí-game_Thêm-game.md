@@ -10,7 +10,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/876e7114-d817-4309-890d-3c5183bff137)
 
-## [Khu vực điền các thông tin thêm game]()
+## [Biểu mẫu thêm game]()
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/5178eda8-77ff-4f41-8690-9105517dc90e)
 
