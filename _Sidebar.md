@@ -18,7 +18,7 @@
     * [khu vực hiển thị game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Khu-v%E1%BB%B1c-hi%E1%BB%87n-th%E1%BB%8B-game)
     * Chân trang
   * ### [Trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game)
-    * Khu vực thanh tìm kiếm
+    * [Khu vực thanh tìm kiếm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-thanh-t%C3%ACm-ki%E1%BA%BFm)
     * Khu vực hiển thị game
     * Khu vực nhãn lọc
     * Khu vực lọc
