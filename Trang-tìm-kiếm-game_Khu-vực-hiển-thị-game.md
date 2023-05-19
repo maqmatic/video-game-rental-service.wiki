@@ -1,0 +1,24 @@
+Khu vực hiển game bao gồm:
+* Dòng Text "Tất cả"
+* Nút sắp xếp
+* Một danh sách các game.
+
+# Dòng text "Tất cả"
+Dòng text này nằm ở đầu khu vực tìm kiếm.
+
+# Nút sắp xếp
+Nút sắp xếp nằm ở đầu khu vưc tìm kiếm.
+Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm:
+* Độ phổ biến: Sắp xếp danh sách game theo độ phổ biến giảm dần (Độ phổ biến được tính theo lượt thuê từ lúc game được thêm vào cơ sở dữ liệu)
+* Ngày phát hành - mới nhất: Sắp xếp danh sách game theo ngày phát hành, game mới hơn sẽ được hiễn thị trước, game cũ hơn sẽ được hiễn thị sau.
+* Ngày phát hành - cũ nhất: Sắp xếp danh sách game theo ngày phát hành, game cũ hơn sẽ được hiễn thị trước, game mới hơn sẽ được hiễn thị sau.
+* Đánh giá - cao nhất: Sắp xếp danh sách game theo điểm đánh giá, game có điểm đánh giá cao hơn sẽ được hiễn thị trước, game có điểm đánh giá thấp hơn sẽ được hiễn thị sau.
+* Đánh giá - thấp hơn: Sắp xếp danh sách game theo điểm đánh giá, game có điểm đánh giá thấp hơn sẽ được hiễn thị trước, game có điểm đánh cao hơn sẽ được hiễn thị sau.
+* A - Z: Sắp xếp game theo thứ tự bảng chữ cái tăng dần.
+* Z - A: Sắp xếp game theo thứ tự bảng chữ cái giảm dần. (kham thảo [Alphabetical order](https://en.wikipedia.org/wiki/Alphabetical_order)
+
+# Danh sách các game
+Danh sách các game là kết quả của việc tìm kiếm, danh sách game có thể bao gồm 1 game hoặc nhiều game được truy xuất từ cơ sở dữ liệu, nếu không thể tìm thấy game dựa trên từ khóa mà người dùng gõ vào thanh tìm kiếm, khi đó khu vực này thay vì hiễn thị danh sách các thẻ game thì sẽ trả về một dòng text thông báo "Không tìm thấy game".
+Trong trường hợp tìm thấy game. Danh sách game sẽ được hiễn thị trên trang game theo dạng bảng gồm các đối tượng game. Trong đó mỗi đối tượng game sẽ có:
+- Một thẻ game (có thể click): Bao gồm hình ảnh của game, khi click vào người dùng sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
+- Một dòng tiêu đề game (có thể click): Bao gồm một link (là tên của game), khi click vào link sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
