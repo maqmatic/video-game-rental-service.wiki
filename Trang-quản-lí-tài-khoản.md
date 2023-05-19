@@ -1,6 +1,6 @@
 # Giao diện trang quản lí tài khoản
 
-![users](https://github.com/qvan7um/video-game-rental-service/assets/99972405/ef4a3740-f367-46e6-a66f-e111a80359fe)
+![users](https://github.com/qvan7um/video-game-rental-service/assets/99972405/6a7e5a05-47e5-484f-bc36-fa2683060239)
 
 # Các thành phần chính
 ## [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Qu%E1%BA%A3n-l%C3%BD_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
@@ -9,7 +9,7 @@
 
 ## [Khu vực tìm kiếm, lọc và sắp xếp người dùng]()
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/70f6e383-96ae-42af-8c3e-d5c5b0b92704)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/7e10f9c9-a34b-4c7e-a4a3-2cce4aaffb68)
 
 ## [Khu vực danh sách người dùng]()
 
