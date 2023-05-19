@@ -1,6 +1,6 @@
 # Trang quản lí game_Thêm game_Biểu mẫu thêm game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/78df9715-6aba-482a-86a2-494fc2c1b818)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0e170fa1-358d-465d-8143-05718a20d112)
 
 Hiển thị một biểu mẫu với các trường thông tin cần thiết để Admin nhập thông tin game mới. Các trường thông tin bao gồm:
 * Tiêu đề game 
@@ -15,6 +15,17 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
 * Nền tảng khác
 
   Hiển thị các check box là các nền tảng để Admin có thể chọn được các nền tàng khác mà game tương thích (có thể chọn một hay nhiều nền tảng khác)
+
+* Nhà phát triển
+
+* Nhà phát hành
+
+* Ngày phát hành 
+  
+  Admin có thể click vào biểu tượng quyển lịch để chọn ngày phát hành 
+  
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/caca87da-b476-4d67-a8b0-5ec9439bea59)
+
 
 * Thẻ
 
