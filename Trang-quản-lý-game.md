@@ -15,7 +15,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b5dad8fb-1c21-437d-8389-ac88954137f6)
 
-## Khu vực các thao tác quản lý
+## [Khu vực các thao tác quản lý](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Khu-v%E1%BB%B1c-c%C3%A1c-thao-t%C3%A1c-qu%E1%BA%A3n-l%C3%BD)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/e8ca95c7-8c13-42dc-a0fd-9084c875344b)
 
