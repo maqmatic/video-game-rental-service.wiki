@@ -1,4 +1,4 @@
-# Thiết kế giao diện trang Games
+# Thiết kế giao diện trang khám phá games
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/f3d2feec-653a-4c9e-9406-da49180fba3c)
 
