@@ -7,6 +7,18 @@ Các thành phần ở khu vực này bao gồm:
 * Nút "Xóa"
 
 # Nút "Thêm"
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/ad135674-e81f-402a-9a15-73a51e7e8024)
+
+Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Thêm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%AD-game_Th%C3%AAm-game)
 # Nút "Chỉ tiết"
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/e66a1e81-e8f4-40ac-a56e-e4e04f299901)
+
+Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Chi tiết game]()
 # Nút "Sửa"
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/76653acd-1e47-4b8a-909e-1a8b55afac69)
+
+Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Sửa game]()
 # Nút "Xóa"
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/31b988b0-1697-4149-a6cc-5a38079f9cb6)
+
+Khi Admin click vào nút thuê, hệ thống sẽ hiện lên [thông báo xóa game]() để Admin quyết định có xóa game hay không
