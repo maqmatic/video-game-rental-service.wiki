@@ -12,8 +12,8 @@
     * [Khu vực liên kết nhanh](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-li%C3%AAn-k%E1%BA%BFt-nhanh)
     * Khu vực giới thiệu chi tiết
     * Chân trang
-  * ### [Trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games)
-    * [Thanh điều hướng trang Games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng-trang-Games)
+  * ### [Trang khám phá games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games)
+    * [Thanh điều hướng trang khám phá games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng-trang-Games)
     * [Khu vực banner game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Khu-v%E1%BB%B1c-banner-game)
     * [khu vực hiển thị game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games_Khu-v%E1%BB%B1c-hi%E1%BB%87n-th%E1%BB%8B-game)
     * Chân trang
