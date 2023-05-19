@@ -1,10 +1,11 @@
 Khu vực hiển game bao gồm:
-* Dòng Text "Tất cả"
+* Dòng Text.
 * Nút sắp xếp
 * Một danh sách các game.
 
-# Dòng text "Tất cả"
-Dòng text này nằm ở đầu khu vực tìm kiếm.
+# Dòng text.
+Nếu kết quả danh sách các game trả về dựa theo từ khóa nhập vào của người dùng lớn hơn 0, thì dòng text có giá trị là "Tất cả".
+Nếu không dòng text có giá trị "Không tìm thấy game".
 
 # Nút sắp xếp
 Nút sắp xếp nằm ở đầu khu vưc tìm kiếm.
@@ -18,7 +19,7 @@ Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm
 * Z - A: Sắp xếp game theo thứ tự bảng chữ cái giảm dần. (tham thảo [Alphabetical order](https://en.wikipedia.org/wiki/Alphabetical_order) )
 
 # Danh sách các game
-Danh sách các game là kết quả của việc tìm kiếm, danh sách game có thể bao gồm 1 game hoặc nhiều game được truy xuất từ cơ sở dữ liệu, nếu không thể tìm thấy game dựa trên từ khóa mà người dùng gõ vào thanh tìm kiếm, khi đó khu vực này thay vì hiễn thị danh sách các thẻ game thì sẽ trả về một dòng text thông báo "Không tìm thấy game".
+Danh sách các game là kết quả của việc tìm kiếm, danh sách game có thể bao gồm 1 game hoặc nhiều game được truy xuất từ cơ sở dữ liệu, nếu không thể tìm thấy game dựa trên từ khóa mà người dùng gõ vào thanh tìm kiếm, khi đó khu vực hiễn game sẽ trống.
 Trong trường hợp tìm thấy game. Danh sách game sẽ được hiễn thị trên trang game theo dạng bảng gồm các đối tượng game. Trong đó mỗi đối tượng game sẽ có:
 - Một thẻ game (có thể click): Bao gồm hình ảnh của game, khi click vào người dùng sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
 - Một dòng tiêu đề game (có thể click): Bao gồm một link (là tên của game), khi click vào link sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
