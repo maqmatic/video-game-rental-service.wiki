@@ -10,13 +10,11 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/876e7114-d817-4309-890d-3c5183bff137)
 
-## [Biểu mẫu thêm game]()
+## [Biểu mẫu thêm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%AD-game_Th%C3%AAm-game_Bi%E1%BB%83u-m%E1%BA%ABu-th%C3%AAm-game)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/5178eda8-77ff-4f41-8690-9105517dc90e)
 
-## [Khu vực các thao tác quản lí]()
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/c7a47e92-86d0-4936-a240-52651f829d0c)
 
 
 
