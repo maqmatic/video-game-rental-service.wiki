@@ -1,6 +1,6 @@
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/105403df-d1fa-4c3d-bfdc-4e8750633990)
 
-Các thành phần trên thanh điều hướng trang Games bao gồm:
+Các thành phần trên thanh điều hướng trang khám phá games bao gồm:
 * Logo GameRental
 * Thanh tìm kiếm
 * Liên kết đến trang tài khoản
