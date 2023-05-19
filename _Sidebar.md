@@ -7,7 +7,7 @@
 * ## Thiết kế database
 * ## Use case diagrams
 
-# App
+# UI/UX
 * ## User
   * ### [Trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7)
     * [Thanh điều hướng trang chủ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
