@@ -2,7 +2,7 @@
 
 # Thiết kế giao  diện trang thuê game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/c5092f05-d941-4a29-a98a-95ecf1f2fa6f)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/97866842-d5fb-419f-8429-88e146f4e5eb)
 
 # Các thành phần chính:
 
@@ -12,7 +12,7 @@
 
 ## [Biểu mẫu thêm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%AD-game_Th%C3%AAm-game_Bi%E1%BB%83u-m%E1%BA%ABu-th%C3%AAm-game)
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/f14b01c6-95fe-4e35-b488-0b40e963be31)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/dbb2ce8c-3f83-4207-b89f-fa0769c1f658)
 
 
 
