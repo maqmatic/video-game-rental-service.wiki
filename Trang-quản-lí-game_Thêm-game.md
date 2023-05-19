@@ -12,7 +12,8 @@
 
 ## [Biểu mẫu thêm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%AD-game_Th%C3%AAm-game_Bi%E1%BB%83u-m%E1%BA%ABu-th%C3%AAm-game)
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/5178eda8-77ff-4f41-8690-9105517dc90e)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/f14b01c6-95fe-4e35-b488-0b40e963be31)
+
 
 
 
