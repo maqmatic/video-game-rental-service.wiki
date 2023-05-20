@@ -1,4 +1,4 @@
-# Giao diện trang quản lí tài khoản
+# Giao diện trang quản lý tài khoản
 
 ![users](https://github.com/qvan7um/video-game-rental-service/assets/99972405/6a7e5a05-47e5-484f-bc36-fa2683060239)
 
@@ -21,7 +21,7 @@ Khi nhấn chọn 1 item trong danh sách người dùng, nó sẽ được high
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0a52942a-903f-402e-9084-fd3cd1e892cb)
 -->
 
-## [Khu vực các thao tác quản lí]()
+## [Khu vực các thao tác quản lý]()
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/90ac9626-680d-4919-b8dc-42b49db0b087)
 
