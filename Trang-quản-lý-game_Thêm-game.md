@@ -1,6 +1,6 @@
 # Thiết kế giao diện trang thêm game
 
-![edit](https://github.com/qvan7um/video-game-rental-service/assets/99972405/f45707dc-2489-4db7-87cb-0d99eaedaaea)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/1458d481-e3dd-4c62-b73f-754e93ee91ca)
 
 # Các thành phần chính:
 
