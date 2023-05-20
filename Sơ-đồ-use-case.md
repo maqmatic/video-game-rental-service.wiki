@@ -8,7 +8,7 @@
 
 Cả user và admin đều phải đăng nhập vào hệ thống. Đăng nhập với vai trò là user sẽ chỉ thấy được phần giao diện cho user. Đăng nhập với vai trò là admin sẽ thấy được phần giao diện quản lý dành cho admin.
 
-## Browse games
+## Khám phá games
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/0f5a01ec-93b1-473a-990f-e778a80ee9b9)
 
