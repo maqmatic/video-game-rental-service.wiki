@@ -1,5 +1,3 @@
-# Trang quản lí game_Sửa game
-
 # Thiết kế giao diện trang sửa game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/89fb3e24-598d-4794-b4c5-2f93703b694b)
