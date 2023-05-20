@@ -13,16 +13,24 @@
     * [Khu vực liên kết nhanh](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-ch%E1%BB%A7_Khu-v%E1%BB%B1c-li%C3%AAn-k%E1%BA%BFt-nhanh)
     * Khu vực giới thiệu chi tiết
     * Chân trang
+
   * ### [Trang khám phá games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-kh%C3%A1m-ph%C3%A1-games)
     * [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-kh%C3%A1m-ph%C3%A1-games_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
     * [Khu vực banner game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-kh%C3%A1m-ph%C3%A1-games_Khu-v%E1%BB%B1c-banner-game)
     * [khu vực hiển thị game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-kh%C3%A1m-ph%C3%A1-games_Khu-v%E1%BB%B1c-hi%E1%BB%87n-th%E1%BB%8B-game)
     * Chân trang
+
   * ### [Trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game)
     * [Khu vực thanh tìm kiếm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-thanh-t%C3%ACm-ki%E1%BA%BFm)
     * [Khu vực hiển thị game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-hi%E1%BB%83n-th%E1%BB%8B-game)
     * [Khu vực lọc](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-l%E1%BB%8Dc)
-  * ### Trang thông tin game
+
+  * ### [Trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game)
+    * Thanh chức năng
+    * Khu vực thông chính
+    * khu vực thông tin phụ
+    * Chân trang
+
   * ### Trang thuê game
   * ### Trang đăng ký
   * ### Form đăng nhập
