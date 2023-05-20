@@ -25,8 +25,8 @@ Danh sách này chứa 2 loại item:
 Khi nhấn chọn 1 trong các item nó sẽ được hiển thị ở khu vực hiện thị ở trên.
 
 Có 2 cách tương tác với danh sách này:
-* Có thể nhấn giữ và kéo sang trái đế di chuyển đến cuối danh sách và ngược lại (kéo sang phải)
-* Có thể nhấn giữ và di chuyển thanh cuộn
+* Có thể nhấn giữ và kéo sang trái đế di chuyển đến cuối danh sách và ngược lại (kéo sang phải).
+* Có thể nhấn giữ và di chuyển thanh cuộn.
 
 # Thông tin game
 
@@ -35,17 +35,19 @@ Có 2 cách tương tác với danh sách này:
 Các thông tin bao gồm:
 * Tiêu đề game
 * Nền tảng
-  * Khi nhấn vào tên nền tảng sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nền tảng đó
+  * Khi nhấn vào tên nền tảng sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nền tảng đó.
 * Thể loại
-  * Khi nhấn vào tên một trong các thể loại được liệt kê sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo thể loại đó
+  * Khi nhấn vào tên một trong các thể loại được liệt kê sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo thể loại đó.
 * Ngày phát hành
 * Nhà phát triển
-  * Khi nhấn vào tên nền nha phát triển sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nhà phát triển đó
+  * Khi nhấn vào tên nền nha phát triển sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nhà phát triển đó.
 * Nhà phát hành
-  * Khi nhấn vào tên nền nha phát hành sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nhà phát hành đó
+  * Khi nhấn vào tên nền nha phát hành sẽ được chuyển hướng đến [trang tìm kiếm game]() đã được lọc theo nhà phát hành đó.
 
 # Nút "Thuê"
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/07c43eb2-c1e7-4c07-be67-2279724fccda)
 
-Khi nhắn vào nút "Thuê" sẽ được chuyển hướng đến [trang thuê game]().
+Khi nhắn vào nút "Thuê":
+* Nếu đã đăng nhập sẽ được chuyển hướng đến [trang thuê game]().
+* Nếu chưa đăng nhập sẽ được chuyển hướng đến [trang đăng ký]().
