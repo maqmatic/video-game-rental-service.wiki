@@ -1,4 +1,4 @@
-# Trang quản lí game_Sửa game_Biểu mẫu sửa game
+# Biểu mẫu sửa thông tin game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/43f7a626-da6f-4e8c-819f-e75b739eabdc)
 
