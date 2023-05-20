@@ -14,7 +14,7 @@
 * Biểu tượng tìm kiếm
   * Khi nhấn vào biểu tượng tìm kiếm sẽ được chuyển hướng đến [trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game) để tiếp tục tìm game khác.
 
-## Khu vực thông tin chính
+## [Khu vực thông tin chính](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-ch%C3%ADnh)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/6aa1aca3-b2dc-4ec5-89d0-f04c0fbbc782)
 
