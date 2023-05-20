@@ -1,6 +1,4 @@
-# Trang quản lí game_Thêm game
-
-# Thiết kế giao  diện trang thuê game
+# Thiết kế giao diện trang thêm game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/97866842-d5fb-419f-8429-88e146f4e5eb)
 
