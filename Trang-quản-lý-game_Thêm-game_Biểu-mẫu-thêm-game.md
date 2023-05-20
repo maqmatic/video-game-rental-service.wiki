@@ -1,4 +1,4 @@
-# Trang quản lí game_Thêm game_Biểu mẫu thêm game
+# Biểu mẫu thêm game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0e170fa1-358d-465d-8143-05718a20d112)
 
