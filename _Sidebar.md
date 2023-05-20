@@ -27,7 +27,7 @@
 
   * ### [Trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game)
     * Thanh chức năng
-    * Khu vực thông chính
+    * [Khu vực thông chính](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-ch%C3%ADnh)
     * khu vực thông tin phụ
     * Chân trang
 
