@@ -1,6 +1,4 @@
-# Trang quản lí game_Xóa game
-
-# Giao diện của thông báo xóa game 
+# Form thông báo xóa game 
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/e1be026d-c5ab-4c18-9285-e3ee8fde5cb7)
 
