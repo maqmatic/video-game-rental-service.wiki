@@ -1,4 +1,4 @@
-# Trang quản lí tài khoản_Khu vực tìm kiếm, lọc và sắp xếp người dùng
+# Trang quản lý tài khoản_Khu vực tìm kiếm, lọc và sắp xếp người dùng
 
 Các thành phần của khu vực này bao gồm: 
 
@@ -20,5 +20,5 @@ Khi nhấn chọn thanh sắp xếp, một menu bao gồm các lựa chọn đ�
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/32279903-cb60-4442-bfc9-5a191e3e8288)
 
-khi chọn A-Z hoặc Z-A, kết quả trả về sẽ là danh sách người dùng được sắp xếp theo thứ tự từ A-Z hoặc Z-A theo tên người dùng
+khi chọn A-Z hoặc Z-A, kết quả trả về sẽ là danh sách người dùng được sắp xếp theo thứ tự từ A-Z hoặc Z-A theo tên người dùng.
 
