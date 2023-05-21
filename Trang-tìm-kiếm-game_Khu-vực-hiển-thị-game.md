@@ -8,6 +8,8 @@ Nếu kết quả danh sách các game trả về dựa theo từ khóa nhập v
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/acdb8954-4c03-41f4-af3e-c4c15b4a8fe2)
 
 Nếu không dòng text có giá trị "Không tìm thấy game".
+![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/d94c44ee-ef24-40ef-b861-732c134384db)
+
 
 # Nút sắp xếp
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/a0077bc5-f952-4fa9-85d7-d90ce9f64b70)
