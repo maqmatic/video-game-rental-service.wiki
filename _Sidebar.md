@@ -31,7 +31,8 @@
     * khu vực thông tin phụ
     * Chân trang
 
-  * ### Trang thuê game
+  * ### [Trang thuê game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-thu%C3%AA-game)
+
   * ### Trang đăng ký
   * ### Form đăng nhập
   * ### Trang hồ sơ
