@@ -13,4 +13,4 @@ Các item được hiển thị trong danh sách sẽ bao gồm các thuộc tí
 
 Số lượng item tối đa trong danh sách là 64.
 
-Có thể double click vào item để chuyển đến [trang thông tin game cho admin]().
+Có thể double click vào item để chuyển đến [trang chi tiết game]().
