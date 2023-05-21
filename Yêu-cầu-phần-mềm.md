@@ -23,22 +23,28 @@
 | 19 | Cập nhật thông tin tài khoản | Với tư cách là khách hàng, tôi muốn có thể cập nhật thông tin tài khoản của tôi để tôi có thể dễ dàng cập nhật khi có sự thay đổi | Phải có | Trang hồ sơ |
 | 20 | Xem thông tin các hợp đồng thuê game | Với tư cách là khách hàng, tôi muốn có thể xem thông tin của các hợp đồng của tôi để tôi có thể nắm bắt được số lượng cũng như trạng thái của từng hợp đồng | Phải có | |
 | 21 | Tự động lưu lại lịch sử thuê vào tài khoản | Với tư cách là khách, tôi muốn mỗi lần thuê game sẽ được tự động lưu lại lịch sử vào tài khoản của tôi để có thể quản lý được hoạt động của tài khoản của tôi | Phải có | |
-| 22 | Xem lịch sử thuê game | Với tư cách là khách hàng, tôi muốn có thể xem lịch sử thuê game của tôi (bao gồm những game đã thuê và đã trả) để tôi có thể theo dõi và tránh việc thuê lại games đã từng thuê | Phải có | Trang hồ sơ |
+| 22 | Xem lịch sử thuê game | Với tư cách là khách hàng, tôi muốn có thể xem lịch sử thuê game của tôi (bao gồm những game đã thuê và đã trả) để tôi có thể theo dõi và tránh việc thuê lại games đã từng thuê | Phải có | Trang hồ sơ | |
+| 23 | Xem tổng điểm tích lũy trong tài khoản | Với tư cách là khách hàng tối muốn có thể xem tổng điểm của mình để tôi có thể sử dụng điểm cho các ưu đãi khác | Phải có | |
 
 # User stories - Quản lý
 | # | Tiêu đề | Mô tả | Mức độ ưu tiên | Ghi chú |
 | - | ------- | ----- | -------------- | ------- |
 | 1 | Thêm, xóa và sửa game | Với tư cách là quản lý, tôi muốn có khả năng thêm, xóa và sửa các thông tin của game trong database để tôi có thể điều chinh sao cho phù hợp với các thông tin mới nhất cũng như tình trạng kho game của tôi | Phải có | |
 | 2 | Tìm kiếm game | Với tư cách là quản lý, tôi muốn có khả năng tìm kiếm game theo tiêu đề và mô tả để tôi có thể nhanh chóng tìm và quản lý game đó | Phải có | |
-| | Lọc game | Với tư cách là quản lý, tôi muốn có khả năng lọc game theo các tiêu chí như thể loại, nhà phát hành... Để tìm kiếm game theo yêu cầu và tiêu chí cụ thể | Phải có | |
-| | Sắp xếp game | Với tư cách là quản lý, tôi muốn có thể sắp xếp game để có thể sắp xếp danh sách game theo tiêu chí phổ biến nhất, ngày phát hành và thứ tự trong bảng chữ cái | Nên có | |
-| | Thêm, xóa và sửa tài khoản | Với tư cách là quản lý, tôi muốn có khả năng thêm, xóa và sửa tài khoản trong database để tôi có thể kiểm soát và quản lý các tài khoản của khách hàng | Phải có | |
-| | Tìm kiếm tài khoản | Với tư cách là quản lý, tôi muốn có khả năng tìm kiếm các tài khoản dựa trên thông tin như, tên tài khoản, họ tên, địa chỉ email hoặc các thông tin hay thuộc tính khác, để nhanh chóng tìm ra thông tin và quản lý tài khoản đó | Phải có | |
-| 3 | Thay đổi tình trạng hợp đồng thuê | Với tư cách là quản lý, tôi phải có khả năng thay đổi tình trạng của hợp đồng dựa trên thực tế để tối có thể chủ động hơn trong việc quản lý bên cạnh những cơ chế tự động | Phải có | |
-| 4 | Tự động cập nhật tình trạng hợp đồng | Với tư cách là quản lý, tôi muốn hệ thống có cơ chế tự động thay đổi tình trạng hợp động (ví dụ đang chờ => đã hủy) để tôi có thể tiết kiệm được thời gian xử lý các hợp đồng | Phải có | |
-| 5 | Tích điểm sau mỗi lần thuê game | Với tư cách là quản lý, tôi muốn khách hàng được tích điểm sau mỗi lần thuê game để họ có thể dùng điểm tích lũy đó để thuê một game khác mà không tốn tiền | Nên có | |
-| 6 | Tự động tạo báo cáo | Với tư cách là quản lý, tôi muốn hệ thông có cơ chế tự động tạo báo cáo (hàng ngày/ hàng tuần/ hàng tháng/ hàng năm) về doang thu, số lượng game được thuê, số lượng hợp đồng hay game được thuê nhiều nhất | Nên có | |
-| 7 | Lọc tài khoản theo tổng điểm tích lũy | Với tư cách là quản lý tôi muốn lọc tài khoản người dùng theo tổng điểm tích lũy để tôi có thể tìm được tài khoản của người dùng dựa theo sự quan tâm của tôi | Nên có | |
-| 8 | Lọc tài khoản theo tình trạng hợp đồng thuê | Với tư cách là nhà quản lý tôi muốn lọc tài khoản người dùng theo tình trạng hợp đồng thuê để tôi có thể tìm được tài khoản người dùng dựa theo sự quan tâm của tôi | Nên có | |
-| 9 | Tự động sắp xếp đánh giá dựa trên lượt like | Với tư cách là nhà quản lý tôi muốn hệ thống có khả năng tự động sắp xếp thông tin đánh của người dùng dựa trên lượt like (đánh giá được like khi người dùng khác thấy thông tin hữu ích) | Nên có | |
-| 10 | Xóa thông tin đánh giá của người dùng | Với tư cách quản lý tôi muốn xóa bài đánh giá của người dùng trong trường hợp đánh giá vi phạm các tiêu chuẩn cộng đồng (ngôn từ thù địch, spam, quấy rối, ...) hoặc những đánh giá dựa trên phiên bản cũ hơn của sản phẩm | Nên có | | 
+| 3 | Lọc game | Với tư cách là quản lý, tôi muốn có khả năng lọc game theo các tiêu chí như thể loại, nhà phát hành... Để tìm kiếm game theo yêu cầu và tiêu chí cụ thể | Phải có | |
+| 4 | Sắp xếp game | Với tư cách là quản lý, tôi muốn có thể sắp xếp game để có thể sắp xếp danh sách game theo tiêu chí phổ biến nhất, ngày phát hành và thứ tự trong bảng chữ cái | Nên có | |
+| 5 | Thêm, xóa và sửa hợp đồng thuê game | Với tư cách là quản lý, tôi muốn có khả năng thêm, xóa và sửa hợp đồng thuê game của khách hàng để tôi có thể dễ dàng quản lý các hợp đồng thuê game | Phải có | |
+| 6 | Tìm kiếm hợp đồng thuê game | Với tư cách là quản lý, tôi muốn có thể tìm kiếm hợp đồng thuê theo thông tin game, khách hàng và tên tài khoản để có thể dễ dàng tìm và quản lý hợp đồng mà tôi quan tâm | Phải có | |
+| 7 | Lọc hợp đồng thuê game | Với tư cách là quản lý, tôi muốn có khả năng lọc các hợp đồng thuê game theo trạng thái, thời hạn thuê để tôi nắm bắt được tình hình tất cả các hợp đồng thuê game | Phải có | |
+| 8 | Tự động cập nhật tình trạng hợp đồng | Với tư cách là quản lý, tôi muốn hệ thống có cơ chế tự động thay đổi tình trạng hợp động (ví dụ đang chờ => đã hủy) để tôi có thể tiết kiệm được thời gian xử lý các hợp đồng | Phải có | |
+| 9 | Tích điểm sau mỗi lần thuê game | Với tư cách là quản lý, tôi muốn khách hàng được tích điểm sau mỗi lần thuê game để họ có thể dùng điểm tích lũy đó để thuê một game khác mà không tốn tiền | Nên có | |
+| 10 | Bảng điều khiển | Với tư cách là quản lý, tôi muốn có một bảng điều khiển (dashboard) thể hiện các thông tin quan trọng như số lượng hợp đồng có hiệu lực, game phổ biến nhất và doanh thu để tôi có thể thực hiện các thay đổi có cơ sở cho doanh nghiệp của tôi | Phải có | |
+| 11 | Thêm, xóa và sửa tài khoản | Với tư cách là quản lý, tôi muốn có khả năng thêm, xóa và sửa tài khoản trong database để tôi có thể kiểm soát và quản lý các tài khoản của khách hàng | Phải có | |
+| 12 | Tìm kiếm tài khoản | Với tư cách là quản lý, tôi muốn có khả năng tìm kiếm các tài khoản dựa trên thông tin như, tên tài khoản, họ tên, địa chỉ email hoặc các thông tin hay thuộc tính khác, để nhanh chóng tìm ra thông tin và quản lý tài khoản đó | Phải có | |
+| 13 | Lọc tài khoản theo tổng điểm tích lũy | Với tư cách là quản lý tôi muốn lọc tài khoản người dùng theo tổng điểm tích lũy để tôi có thể tìm được tài khoản của người dùng dựa theo sự quan tâm của tôi | Nên có | |
+| 14 | Lọc tài khoản theo tình trạng hợp đồng thuê | Với tư cách là nhà quản lý tôi muốn lọc tài khoản người dùng theo tình trạng hợp đồng thuê để tôi có thể tìm được tài khoản người dùng dựa theo sự quan tâm của tôi | Nên có | |
+
+<!--
+| 15 | Tự động sắp xếp đánh giá dựa trên lượt like | Với tư cách là nhà quản lý tôi muốn hệ thống có khả năng tự động sắp xếp thông tin đánh của người dùng dựa trên lượt like (đánh giá được like khi người dùng khác thấy thông tin hữu ích) | Nên có | |
+| 16 | Xóa thông tin đánh giá của người dùng | Với tư cách quản lý tôi muốn xóa bài đánh giá của người dùng trong trường hợp đánh giá vi phạm các tiêu chuẩn cộng đồng (ngôn từ thù địch, spam, quấy rối, ...) hoặc những đánh giá dựa trên phiên bản cũ hơn của sản phẩm | Nên có | | 
+-->
