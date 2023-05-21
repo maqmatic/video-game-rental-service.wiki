@@ -14,6 +14,8 @@ Cả user và admin đều phải đăng nhập vào hệ thống. Đăng nhập
 
 ## Thuê game
 
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ad091a25-b7ff-4d9b-984a-034bece6e255)
+
 ## Quản lý games
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/2944593b-a30a-41c8-b9cc-6d5ad05ee9de)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/16b8dcac-48ed-4576-8dfe-51a8da716d5c)
