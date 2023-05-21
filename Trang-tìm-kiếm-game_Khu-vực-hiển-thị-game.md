@@ -17,7 +17,7 @@ Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm
 * Đánh giá - thấp hơn: Sắp xếp danh sách game theo điểm đánh giá, game có điểm đánh giá thấp hơn sẽ được hiễn thị trước, game có điểm đánh cao hơn sẽ được hiễn thị sau.
 * A - Z: Sắp xếp game theo thứ tự bảng chữ cái tăng dần.
 * Z - A: Sắp xếp game theo thứ tự bảng chữ cái giảm dần.  
-(tham thảo [Alphabetical order](https://en.wikipedia.org/wiki/Alphabetical_order))
+(tham thảo [Lexicographic order](https://en.wikipedia.org/wiki/Lexicographic_order))
 
 # Danh sách các game
 Danh sách các game là kết quả của việc tìm kiếm, danh sách game có thể bao gồm 1 game hoặc nhiều game được truy xuất từ cơ sở dữ liệu, nếu không thể tìm thấy game dựa trên từ khóa mà người dùng gõ vào thanh tìm kiếm, khi đó khu vực hiễn game sẽ trống.
