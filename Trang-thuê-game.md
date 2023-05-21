@@ -35,7 +35,7 @@ Các thông tin khách hàng bao gồm:
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/53212417-1028-4cb0-8c49-36973be248f3)
 
 Các thông tin bao gồm:
-* Các thông tin chính của game như hình ảnh trailer, tên game, thể loại game
+* Các thông tin chính của game như hình ảnh trailer, tên game, thể loại game. Để có thể xem chi tiết game cần thuê, khách hàng di chuột tới khu vực tên game và click trái chuột, [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) sẽ hiện ra
 * Thông tin thành tiền 
    * Phí vận chuyển được tính theo km (nếu khách hàng chọn phương thức giao tận nhà)
    * Tiền thuê game
