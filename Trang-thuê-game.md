@@ -18,24 +18,24 @@
 
 Các thông tin khách hàng bao gồm:
 * Họ tên
-   * Họ tên khách hàng phải ghi hoa chữ cái đầu của mỗi từ, không được chứa kí tự số hay kí tự đặc biệt
+   * Họ tên phải ghi hoa chữ cái đầu của mỗi từ, không được chứa kí tự số hay kí tự đặc biệt
 * Email
 * Số điện thoại
    * Số điện thoại phải là kí tự số
 * Địa chỉ
 * Thời hạn thuê 
-   * Để chọn thời hạn thuê, khách hàng ấn vào dấu mũi tên bên phải ô thời hạn thuê. Một list các thời hạn thuê tương ứng với phí thuê sẽ được mở xuống như hình
+   * Để chọn thời hạn thuê, ấn vào dấu mũi tên bên phải ô thời hạn thuê. Một list các thời hạn thuê tương ứng với phí thuê sẽ được mở xuống như hình
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/52c327a5-3b01-496a-9f4b-ec67d0a475bc)
 
-   Sau đó, khách hàng chọn thời gian thuê phù hơp với nhu cầu của mình
+   Sau đó, nhấn chọn thời gian thuê phù hơp với nhu cầu 
 
 ## Khu vực thông tin game muốn thuê
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/53212417-1028-4cb0-8c49-36973be248f3)
 
 Các thông tin bao gồm:
-* Các thông tin chính của game như hình ảnh trailer, tên game, thể loại game. Để có thể xem chi tiết game cần thuê, khách hàng di chuột tới khu vực tên game và click trái chuột, [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) sẽ hiện ra
+* Các thông tin chính của game như hình ảnh trailer, tên game, thể loại game. Để có thể xem chi tiết game cần thuê, di chuột tới khu vực tên game và click trái chuột, [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) sẽ hiện ra
 * Thông tin thành tiền 
    * Phí vận chuyển được tính theo km (nếu khách hàng chọn phương thức giao tận nhà)
    * Tiền thuê game
@@ -48,7 +48,7 @@ Các thông tin bao gồm:
 Các thông tin bao gồm 
 * Phương thức nhận hàng
   * Nhận tại cửa hàng
-    Khi khách hàng tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
+    Khi tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
 
     ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/1901a243-ada1-48f4-bc76-3433a950e1b6)
 
@@ -62,7 +62,7 @@ Các thông tin bao gồm
 
 * Phương thức thanh toán 
     
-    Khách hàng chọn một trong hai hình thức thanh toán
+    Chọn một trong hai hình thức thanh toán
     * Thanh toán qua thẻ tín dụng/ ghi nợ
     * Thanh toán sau khi nhận hàng
 ## Thanh chức năng dưới
@@ -72,7 +72,7 @@ Các thông tin bao gồm
 Thanh chức năng này gồm hai nút với hai chức năng khác nhau
 
 * Xác nhận
-   Sau khi hoàn thành xong các thông tin, khách hàng ấn Xác nhận để tạo hợp đồng thuê. Hợp đồng thuê sẽ được thêm với trạng thái đang chờ
+   Sau khi hoàn thành xong các thông tin, ấn Xác nhận để tạo hợp đồng thuê. Hợp đồng thuê sẽ được thêm với trạng thái đang chờ
 
 * Hủy
-   Khi khách hàng không muốn tiếp tục thuê, ấn vào nút Hủy để trở lại trang trước [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) 
+   Khi không muốn tiếp tục thuê, ấn vào nút Hủy để trở lại trang trước [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) 
