@@ -49,23 +49,22 @@ Các thông tin bao gồm
 * Phương thức nhận hàng
      * Nhận tại cửa hàng
 
-Khi khách hàng tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
+      Khi khách hàng tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/1901a243-ada1-48f4-bc76-3433a950e1b6)
+      ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/1901a243-ada1-48f4-bc76-3433a950e1b6)
 
-Cửa sổ lịch sẽ mở ra
+      Cửa sổ lịch sẽ mở ra
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/f46550b2-719e-4c06-8a0d-54eb3b36879f)
+      ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/f46550b2-719e-4c06-8a0d-54eb3b36879f)
 
-Khách hàng sử dụng mũi tên và các nút chức năng để chọn ngày đến nhận thích hợp.
+      Khách hàng sử dụng mũi tên và các nút chức năng để chọn ngày đến nhận thích hợp.
 
     * Giao tận nhà
 
 * Phương thức thanh toán 
-
-Khách hàng chọn một trong hai hình thức thanh toán
-   * Thanh toán qua thẻ tín dụng/ ghi nợ
-   * Thanh toán sau khi nhận hàng
+    Khách hàng chọn một trong hai hình thức thanh toán
+    * Thanh toán qua thẻ tín dụng/ ghi nợ
+    * Thanh toán sau khi nhận hàng
 ## Thanh chức năng dưới
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/52ebda32-ae08-4ee3-b577-dd78970337fd)
