@@ -12,7 +12,6 @@ Nếu không thể tìm được bất kì kết quả nào dựa trên từ kh�
 
 
 # Nút sắp xếp
-![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/a0077bc5-f952-4fa9-85d7-d90ce9f64b70)
 Nút sắp xếp nằm ở đầu khu vưc tìm kiếm.
 Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm:
 * Độ phổ biến: Sắp xếp danh sách game theo độ phổ biến giảm dần (Độ phổ biến được tính theo lượt thuê từ lúc game được thêm vào cơ sở dữ liệu)
@@ -23,11 +22,12 @@ Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm
 * A - Z: Sắp xếp game theo thứ tự bảng chữ cái tăng dần.
 * Z - A: Sắp xếp game theo thứ tự bảng chữ cái giảm dần.  
 (tham thảo [Lexicographic order](https://en.wikipedia.org/wiki/Lexicographic_order))
+![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/a0077bc5-f952-4fa9-85d7-d90ce9f64b70)
 
 # Danh sách các game
-![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/7f7b992f-0fb0-476a-a0e5-8a75739bbebe)
-
 Danh sách các game là kết quả của việc tìm kiếm, danh sách game có thể bao gồm 1 game hoặc nhiều game được truy xuất từ cơ sở dữ liệu, nếu không thể tìm thấy game dựa trên từ khóa mà người dùng gõ vào thanh tìm kiếm, khi đó khu vực hiễn game sẽ trống.
 Trong trường hợp tìm thấy game. Danh sách game sẽ được hiễn thị trên trang game theo dạng bảng gồm các đối tượng game. Trong đó mỗi đối tượng game sẽ có:
 - Một thẻ game (có thể click): Bao gồm hình ảnh của game, khi click vào người dùng sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
 - Một dòng tiêu đề game (có thể click): Bao gồm một link (là tên của game), khi click vào link sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/7f7b992f-0fb0-476a-a0e5-8a75739bbebe)
