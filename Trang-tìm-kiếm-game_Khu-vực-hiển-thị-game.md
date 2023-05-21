@@ -4,7 +4,7 @@ Khu vực hiển game bao gồm:
 * Một danh sách các game.
 
 # Dòng text
-Nếu kết quả danh sách các game trả về dựa theo từ khóa nhập vào của người dùng lớn hơn 0, thì dòng text có giá trị là "Tất cả".
+Nếu kết quả danh sách các game trả về dựa theo từ khóa nhập vào của người dùng lớn hơn 0, thì dòng text có giá trị là "Kết quả cho" cộng với từ khóa mà người dùng nhập. Chẳng hạn người dùng nhập "God", thì dòng text có giá trị là "Kết quả cho "God"".
 Nếu không dòng text có giá trị "Không tìm thấy game".
 
 # Nút sắp xếp
