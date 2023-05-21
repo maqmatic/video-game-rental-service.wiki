@@ -1,5 +1,5 @@
 # Thiết kế giao diện trang thuê game
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/6a124402-fd00-4c74-af57-dac6cbc20aa5)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/a0e26450-26c0-4211-9022-5a738b1e35af)
 
 # Các thành phần chính
 ## Thanh chức năng
