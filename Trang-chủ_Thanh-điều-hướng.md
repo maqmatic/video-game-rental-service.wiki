@@ -15,7 +15,7 @@ Khi nhấn vào logo GameRental sẽ được chuyển hướng về [trang ch�
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/c32a597e-6fc0-4748-95c2-e97f2947e2bc)
 
-Khi nhấn vào liên kết "Games" sẽ được chuyển hướng đến [trang games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-Games).
+Khi nhấn vào liên kết "Games" sẽ được chuyển hướng đến [trang games](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-kh%C3%A1m-ph%C3%A1-games).
 
 # Nút "Đăng nhập"
 
