@@ -13,7 +13,7 @@ Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Th�
 # Nút "Chỉ tiết"
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/e66a1e81-e8f4-40ac-a56e-e4e04f299901)
 
-Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Chi tiết game]().
+Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Chi tiết game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Chi-ti%E1%BA%BFt-game).
 # Nút "Sửa"
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/76653acd-1e47-4b8a-909e-1a8b55afac69)
 
