@@ -13,7 +13,7 @@
   
   * Quay lại trang [trang quản lý game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game) 
 
-## [Khu vực thông tin chính](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-ch%C3%ADnh)
+## [Khu vực thông tin chính](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Chi-ti%E1%BA%BFt-game_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-ch%C3%ADnh)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/298f5764-3bd9-457c-ac19-ab25c1a540ca)
 
