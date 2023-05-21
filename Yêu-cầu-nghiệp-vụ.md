@@ -8,11 +8,10 @@
 * Ứng dụng phải có khả năng dễ dàng tìm kiếm trò chơi theo tiêu đề.
 * Ứng dụng phải có khả năng lọc trò chơi theo thể loại, nền tảng, ngày phát hành, nhà phát hành, nhà phát triển.
 * Ứng dụng phải phải đáp ứng được việc hiển thị cho người dùng thông tin trò chơi một cách chi tiết, như giới thiệu trò chơi, cơ chế, hay yêu cầu về cấu hình máy, đồ họa hay đánh giá của những người dùng khác về trò chơi.
-* Chức năng thêm game yêu thích: Người dùng cần có thể thêm các trò chơi yêu thích của họ vào danh sách trên trang web. Trang web cần cung cấp một nút "Thêm vào danh sách yêu thích" trên trang chi tiết của mỗi trò chơi, hoặc trên trang danh sách các trò chơi.
 * Khi cho thuê ứng dụng phải nêu rõ những thông tin về giá thuê cũng nhưng kế hoạch về khoảng thời gian thuê.
 * Ứng dụng cho phép người dùng xem lịch sử đơn hàng và những đơn hàng đang thuê hiện tại, cùng với tùy chọn hoàn trả trò chơi nếu muốn.
 * khách hàng có thể đánh giá sản phẩm mà họ đã thuê để giúp những khách hàng khác có thể đưa ra quyết định thuê sản phẩm này hay không. Các đánh giá này nên được hiển thị trên trang chi tiết sản phẩm của trang web.
-* Đặt hàng: cung cấp giao diện để người dùng đặt hàng các game console, chọn thời gian thuê, thanh toán và địa chỉ giao hàng.
+* Đặt thuê: cung cấp giao diện để người dùng đặt hàng các game console, chọn thời gian thuê, thanh toán và địa chỉ giao hàng.
 * Ứng dụng có khả năng thông báo cho người dùng những sự kiện quan trọng, cũng như ngày hết hạn qua email hay message.
 * Ứng dụng có giao diện dễ nhìn, dễ tiếp cận, cũng cần có mục về sự kiện cũng như những gợi ý cho người dùng.
 
