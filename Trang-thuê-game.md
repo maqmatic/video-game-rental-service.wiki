@@ -48,7 +48,6 @@ Các thông tin bao gồm:
 Các thông tin bao gồm 
 * Phương thức nhận hàng
      * Nhận tại cửa hàng
-
       Khi khách hàng tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
 
       ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/1901a243-ada1-48f4-bc76-3433a950e1b6)
@@ -62,6 +61,7 @@ Các thông tin bao gồm
     * Giao tận nhà
 
 * Phương thức thanh toán 
+    
     Khách hàng chọn một trong hai hình thức thanh toán
     * Thanh toán qua thẻ tín dụng/ ghi nợ
     * Thanh toán sau khi nhận hàng
