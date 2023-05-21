@@ -16,7 +16,7 @@ Các thành phần ở khu vực liên kết nhanh bao gồm các nút liên k�
 * "Nintendo Switch"
 * ...
 
-Khi nhấn vào 1 trong các nút này sẽ được chuyển hướng đến [trang tìm kiếm game]() và tham số tương ứng với tên nền tảng sẽ được truyền vào hàm lọc. Tương tự như việc đi đến [trang tìm kiếm game]() và lọc theo nền tảng.
+Khi nhấn vào 1 trong các nút này sẽ được chuyển hướng đến [trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game) và tham số tương ứng với tên nền tảng sẽ được truyền vào hàm lọc. Tương tự như việc đi đến [trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game) và lọc theo nền tảng.
 
 # Hàng thứ hai
 
@@ -28,4 +28,4 @@ Khi nhấn vào 1 trong các nút này sẽ được chuyển hướng đến [t
 * "Mới ra mắt"
 * ...
 
-Khi nhấn vào 1 trong các nút này sẽ được chuyển hướng đến [trang tìm kiếm game]() và tham số tương ứng với tên nhãn sẽ được truyền hàm lọc. Tương tự như việc đi đến [trang tìm kiếm game]() và lọc theo nhãn.
+Khi nhấn vào 1 trong các nút này sẽ được chuyển hướng đến [trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game) và tham số tương ứng với tên nhãn sẽ được truyền hàm lọc. Tương tự như việc đi đến [trang tìm kiếm game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game) và lọc theo nhãn.
