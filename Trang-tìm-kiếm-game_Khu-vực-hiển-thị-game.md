@@ -7,7 +7,7 @@ Khu vực hiển game bao gồm:
 Nếu kết quả danh sách các game trả về dựa theo từ khóa nhập vào của người dùng lớn hơn 0, thì dòng text có giá trị là "Kết quả cho" cộng với từ khóa mà người dùng nhập. Chẳng hạn người dùng nhập "God", thì dòng text có giá trị là "Kết quả cho "God"".
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/acdb8954-4c03-41f4-af3e-c4c15b4a8fe2)
 
-Nếu không dòng text có giá trị "Không tìm thấy game".
+Nếu không thể tìm được bất kì kết quả nào dựa trên từ khóa mà người dùng nhập thì dòng text sẽ có giá trị là "Không tìm thấy game".
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/d94c44ee-ef24-40ef-b861-732c134384db)
 
 
