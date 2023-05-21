@@ -11,5 +11,8 @@ Có 2 cách để tìm kiếm game:
 
 # Nút quay lại
 Khi click vào biểu tượng này sẽ quay lại trang trước đó, là trang mà có thế sử dụng thanh tìm kiếm:
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/533dfceb-23bb-40c1-8e58-73224e192c86)
+
 * Có thế là Trang chủ 
 * Có thể là trang tìm kiếm khác
