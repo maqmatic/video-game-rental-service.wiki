@@ -22,6 +22,7 @@ Khi click vào nút sắp xếp một menus sẽ hiện ra. menus này bao gồm
 * A - Z: Sắp xếp game theo thứ tự bảng chữ cái tăng dần.
 * Z - A: Sắp xếp game theo thứ tự bảng chữ cái giảm dần.  
 (tham thảo [Lexicographic order](https://en.wikipedia.org/wiki/Lexicographic_order))
+
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/a0077bc5-f952-4fa9-85d7-d90ce9f64b70)
 
 # Danh sách các game
