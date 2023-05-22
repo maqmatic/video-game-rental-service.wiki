@@ -37,7 +37,7 @@ Các thông tin khách hàng bao gồm:
 Các thông tin bao gồm:
 * Các thông tin chính của game như hình ảnh trailer, tên game, thể loại game. Để có thể xem chi tiết game cần thuê, di chuột tới khu vực tên game và click trái chuột, [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) sẽ hiện ra
 * Thông tin thành tiền 
-   * Phí vận chuyển được tính theo km (nếu khách hàng chọn phương thức giao tận nhà)
+   * Phí vận chuyển(nếu khách hàng chọn phương thức giao tận nhà)
    * Tiền thuê game
    * Tổng thành tiền
 ## Khu vực phương thức nhận hàng và thanh toán
@@ -48,6 +48,7 @@ Các thông tin bao gồm:
 Các thông tin bao gồm 
 * Phương thức nhận hàng
   * Nhận tại cửa hàng
+    
     Khi tích chọn nhận tại cửa hàng, sẽ xuất hiện cửa sổ ngày đến nhận bên dưới. Khách hàng click vào biểu tưởng chiếc lịch để chọn ngày
 
     ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/1901a243-ada1-48f4-bc76-3433a950e1b6)
@@ -72,7 +73,7 @@ Các thông tin bao gồm
 Thanh chức năng này gồm hai nút với hai chức năng khác nhau
 
 * Xác nhận
-   Sau khi hoàn thành xong các thông tin, ấn Xác nhận để tạo hợp đồng thuê. Hợp đồng thuê sẽ được thêm với trạng thái đang chờ
+   * Sau khi hoàn thành xong các thông tin, ấn Xác nhận để tạo hợp đồng thuê. Hợp đồng thuê sẽ được thêm với trạng thái đang chờ
 
 * Hủy
-   Khi không muốn tiếp tục thuê, ấn vào nút Hủy để trở lại trang trước [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) 
+   * Khi không muốn tiếp tục thuê, ấn vào nút Hủy để trở lại trang trước [trang thông tin game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-th%C3%B4ng-tin-game) 
