@@ -5,7 +5,7 @@
 
 # Hệ thống
 * ## [Sơ đồ use case](https://github.com/qvan7um/video-game-rental-service/wiki/S%C6%A1-%C4%91%E1%BB%93-use-case)
-* ## Thiết kế database
+* ## [Thiết kế database](https://github.com/qvan7um/video-game-rental-service/wiki/Thi%E1%BA%BFt-k%E1%BA%BF-database)
 
 # UI/UX
 * ## User
