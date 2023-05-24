@@ -7,7 +7,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/989a0b32-9bd4-41e9-afbc-c4a73d48e5c4)
 
-## [Khu tìm kiếm, lọc và sắp xếp hợp đồng]()
+## [Khu tìm kiếm, lọc và sắp xếp hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Khu-v%E1%BB%B1c-t%C3%ACm-ki%E1%BA%BFm,-l%E1%BB%8Dc-v%C3%A0-s%E1%BA%AFp-x%E1%BA%BFp-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/1be77792-3ffc-4444-ba60-fd8c4f2ad9fa)
 
