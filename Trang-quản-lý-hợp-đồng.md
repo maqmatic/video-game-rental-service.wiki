@@ -11,7 +11,7 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/1be77792-3ffc-4444-ba60-fd8c4f2ad9fa)
 
-## [Khu vực danh sách hợp đồng]()
+## [Khu vực danh sách hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Khu-v%E1%BB%B1c-danh-s%C3%A1ch-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/574b3648-cfe4-4428-ae19-c8841176014e)
 
