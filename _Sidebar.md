@@ -59,3 +59,4 @@
     * [Thanh điều hướng](https://github.com/qvan7um/video-game-rental-service/wiki/Qu%E1%BA%A3n-l%C3%BD_Thanh-%C4%91i%E1%BB%81u-h%C6%B0%E1%BB%9Bng)
     * [Khu vực tìm kiếm, lọc và sắp xếp hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Khu-v%E1%BB%B1c-t%C3%ACm-ki%E1%BA%BFm,-l%E1%BB%8Dc-v%C3%A0-s%E1%BA%AFp-x%E1%BA%BFp-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
     * [Khu vực danh sách hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Khu-v%E1%BB%B1c-danh-s%C3%A1ch-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
+    * [Khu vực các thao tác quản lý](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Khu-v%E1%BB%B1c-c%C3%A1c-thao-t%C3%A1c-qu%E1%BA%A3n-l%C3%BD)
