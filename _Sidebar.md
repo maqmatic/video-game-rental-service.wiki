@@ -37,7 +37,11 @@
 
   * ### Trang đăng ký
   * ### Form đăng nhập
-  * ### [Trang hồ sơ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1)
+  * ### [Trang hồ sơ]
+(https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1)
+   * [Khu vực thông tin cá nhân]
+   * [Khu vực hợp đồng đang chờ ]
+   * [Khu vực lịch sử thuê game]
 
 * ## Admin
   * ### Trang dashboard
