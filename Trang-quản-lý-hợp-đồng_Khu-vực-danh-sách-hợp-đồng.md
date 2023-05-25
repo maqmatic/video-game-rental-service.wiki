@@ -13,4 +13,4 @@ Các item được hiển thị trong danh sách sẽ bao gồm các thuộc tí
 * Số điện thoại người thuê
 * Tình trạng hợp đồng
 
-Admin có thể double click để chuyển sang trang [thông tin hợp đồng]().
+Admin có thể double click để chuyển sang trang [thông tin hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%AD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_Chi-ti%E1%BA%BFt-h%E1%BB%A3p-%C4%91%E1%BB%93ng).
