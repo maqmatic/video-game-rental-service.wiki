@@ -14,7 +14,7 @@ Sau khi hoàn thành các thông tin, ấn nút Đăng ký để đăng ký tài
 # Đăng ký thành công
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/b3ac9575-1acc-4342-ac5c-1fc5313b3523)
 
-Đăng ký tài khoản thành công, màn hình chuyển tới trang đăng nhập
+Đăng ký tài khoản thành công, màn hình chuyển tới trang [đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
 # Email không hợp lệ
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/d8cecd0f-5cf6-4ac9-a243-cd70e84f4fcf)
 
