@@ -35,7 +35,7 @@
 
   * ### [Trang thuê game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-thu%C3%AA-game)
 
-  * ### Trang đăng ký
+  * ### [Trang đăng ký](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-k%C3%BD)
   * ### [Form đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
   * ### [Trang hồ sơ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1)
     * [Khu vực thông tin cá nhân](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-c%C3%A1-nh%C3%A2n)
