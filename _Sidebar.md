@@ -40,7 +40,14 @@
     * Khu vực phương thức nhận hàng và thanh toán
 
   * ### [Trang đăng ký](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-k%C3%BD)
-  * ### [Form đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
+    * Tiêu đề
+    * Nút quay lại
+    * [Form đăng ký](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-k%C3%BD_Form-%C4%91%C4%83ng-k%C3%BD)
+    * Liên kết đến trang đăng nhập
+  * ### [Trang đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
+    * Tiêu đề
+    * Form đăng nhập
+    * Liên kết đến trang đăng ký
   * ### [Trang hồ sơ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1)
     * [Khu vực thông tin cá nhân](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-c%C3%A1-nh%C3%A2n)
    
