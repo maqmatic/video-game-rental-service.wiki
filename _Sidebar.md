@@ -34,6 +34,10 @@
     * Chân trang
 
   * ### [Trang thuê game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-thu%C3%AA-game)
+    * Thanh chức năng
+    * Khu vực thông tin khách hàng
+    * Khu vực thông tin game muốn thuê
+    * Khu vực phương thức nhận hàng và thanh toán
 
   * ### [Trang đăng ký](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-k%C3%BD)
   * ### [Form đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
