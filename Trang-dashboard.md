@@ -10,6 +10,7 @@
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/d96bec4e-3735-420c-bbd3-1253c091b7f4)
 ## Lịch sử các hợp đồng thuê gần nhất 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/50e4f8df-d276-4e05-9dce-b41936ab2377)
+
 Giúp người quản lý có thể xem được các hợp đồng thuê gần đây và các thông tin cơ bản của hợp đồng
 ## Doanh thu tháng
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/406e0026-29df-435a-8144-af09ca19af3d)
