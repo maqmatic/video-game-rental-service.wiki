@@ -44,7 +44,7 @@
     * Nút quay lại
     * [Form đăng ký](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-k%C3%BD_Form-%C4%91%C4%83ng-k%C3%BD)
     * Liên kết đến trang đăng nhập
-  * ### [Trang đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
+  * ### [Trang đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-nh%E1%BA%ADp)
     * Tiêu đề
     * Form đăng nhập
     * Liên kết đến trang đăng ký
