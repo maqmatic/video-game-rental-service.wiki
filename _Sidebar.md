@@ -46,7 +46,7 @@
     * Liên kết đến trang đăng nhập
   * ### [Trang đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-nh%E1%BA%ADp)
     * Tiêu đề
-    * Form đăng nhập
+    * [Form đăng nhập](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-%C4%91%C4%83ng-nh%E1%BA%ADp_Form-%C4%91%C4%83ng-nh%E1%BA%ADp)
     * Liên kết đến trang đăng ký
   * ### [Trang hồ sơ](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1)
     * [Khu vực thông tin cá nhân](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-h%E1%BB%93-s%C6%A1_Khu-v%E1%BB%B1c-th%C3%B4ng-tin-c%C3%A1-nh%C3%A2n)
