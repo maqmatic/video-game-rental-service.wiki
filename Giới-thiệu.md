@@ -4,8 +4,7 @@ GameRental là dịch vụ cho thuê video game trên các nền tảng khác nh
 
 # Công nghệ sử dụng
 * ASP.NET Core
-  * Blazor
-  * MVC
+  * React SPA
 * MongoDB
 
 # Thành viên nhóm
