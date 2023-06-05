@@ -17,7 +17,7 @@ Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Chi
 # Nút "Sửa"
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/76653acd-1e47-4b8a-909e-1a8b55afac69)
 
-Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Sửa hợp đồng]().
+Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [Sửa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_S%E1%BB%ADa-h%E1%BB%A3p-%C4%91%E1%BB%93ng).
 # Nút "Xóa"
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/31b988b0-1697-4149-a6cc-5a38079f9cb6)
 
