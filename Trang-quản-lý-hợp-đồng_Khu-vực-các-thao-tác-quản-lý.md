@@ -21,4 +21,4 @@ Khi Admin click vào nút thuê, hệ thống sẽ dẫn Admin đến trang [S�
 # Nút "Xóa"
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/31b988b0-1697-4149-a6cc-5a38079f9cb6)
 
-Khi Admin click vào nút thuê, hệ thống sẽ hiện lên [thông báo hợp đồng]() để xác nhận xóa hợp đồng.
+Khi Admin click vào nút thuê, hệ thống sẽ hiện lên [thông báo xóa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_X%C3%B3a-h%E1%BB%A3p-%C4%91%E1%BB%93ng) để xác nhận xóa hợp đồng.
