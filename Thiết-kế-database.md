@@ -1,6 +1,6 @@
 # Class diagram (Sơ đồ lớp) biểu diễn database
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/a0462e21-95f9-4df5-bfe0-1c46d90e9bf0)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/855d85e8-9101-45d7-9e77-5be5d755216d)
 
 Database được biểu diễn bằng UML class diagram, bao gồm 3 mô hình dữ liệu:
 * Account
