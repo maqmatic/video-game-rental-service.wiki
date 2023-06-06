@@ -12,8 +12,6 @@
 * Ứng dụng cho phép người dùng xem lịch sử đơn hàng và những đơn hàng đang thuê hiện tại, cùng với tùy chọn hoàn trả trò chơi nếu muốn.
 * khách hàng có thể đánh giá sản phẩm mà họ đã thuê để giúp những khách hàng khác có thể đưa ra quyết định thuê sản phẩm này hay không. Các đánh giá này nên được hiển thị trên trang chi tiết sản phẩm của trang web.
 * Đặt thuê: cung cấp giao diện để người dùng đặt hàng các game console, chọn thời gian thuê, thanh toán và địa chỉ giao hàng.
-* Ứng dụng có khả năng thông báo cho người dùng những sự kiện quan trọng, cũng như ngày hết hạn qua email hay message.
-* Ứng dụng có giao diện dễ nhìn, dễ tiếp cận, cũng cần có mục về sự kiện cũng như những gợi ý cho người dùng.
 
 # Quản lý
 * Ứng dụng phải có khả năng thêm video game mới vào hệ thống bằng cách nhập vào các thông tin chi tiết như tiêu đề, mô tả, nền tảng, thể loại, nhà phát triển, nhà phát hành, trailers và ảnh chụp trong game.
