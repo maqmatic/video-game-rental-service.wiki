@@ -21,3 +21,8 @@ Cả user và admin đều phải đăng nhập vào hệ thống. Đăng nhập
 * ## Quản lý games
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/16b8dcac-48ed-4576-8dfe-51a8da716d5c)
+
+* ## Quản lý contracts
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/5ea43767-d4d5-485f-a0e9-b2c6913b9d4f)
+
