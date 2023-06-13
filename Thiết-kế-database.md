@@ -1,6 +1,6 @@
 # Class diagram biểu diễn database (MongoDB denormalized + normalized)
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/2082e848-2d75-4521-87b9-8dfea33b6bf5)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/414f5a1b-0285-494d-b487-e0d4aa52d250)
 
 _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 
@@ -18,7 +18,6 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | Description | String | Phần mô tả của game. |
 | ESRBRating | String | Đánh giá ESRB của game. |
 | Media | GameMedia (Array) | Subdocument chứa các media của game như trailers, screenshots. |
-| TotalContracts | Int | Tổng số lương contract thuê game này. |
 | Price | RentPrice | Giá thuê của game tương ứng với thời hạn thuê. |
 
 - ### GameMedia - Subdocument (_Có thể thay đổi_)
@@ -48,8 +47,8 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | PaymentMethod | String | Phương thức thanh toán. |
 | ShipmentMethod | String | Phương thức nhận game. |
 | ShippingFee | Decimal | Phí vận chuyển đối với phương thức giao game tận nhà. |
-| LateFee | Decimal | Phí trễ hạn |
-| TotalCost | Decimal | Tổng số tiền phải trả cho contract. |
+| LateFee | Decimal | Phí trễ hạn. Được tính bằng cách lấy ngày hiện tại trừ cho EndDate và nhân với một số tiền không đổi. |
+| TotalCost | Decimal | Tổng số tiền phải trả cho contract. (ShippingFee + LateFee + RentPrice.xxxDays) |
 
 - ### Customer - Subdocument
 | Trường | Kiểu dữ liệu | Mô tả |
