@@ -48,7 +48,7 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | ShipmentMethod | String | Phương thức nhận game. |
 | ShippingFee | Decimal | Phí vận chuyển đối với phương thức giao game tận nhà. |
 | LateFee | Decimal | Phí trễ hạn. Được tính bằng cách lấy ngày hiện tại trừ cho EndDate và nhân với một số tiền không đổi. |
-| TotalCost | Decimal | Tổng số tiền phải trả cho contract. (ShippingFee + LateFee + RentPrice.xxxDays) |
+| TotalCost | Decimal | Tổng số tiền phải trả cho contract. (ShippingFee + RentPrice.xxxDays) |
 
 - ### Customer - Subdocument
 | Trường | Kiểu dữ liệu | Mô tả |
