@@ -26,9 +26,6 @@ Các thông tin được hiển thị bao gồm:
   * Điều khoản hợp đồng
   * Trạng thái hợp đồng
 
-Để xem chi tiết điều khoản hợp đồng, Admin ấn vòa dòng chữ "Xem chi tiết" ở phần hợp đồng để xem chi tiết điều khoản và thực hiện các thao tác quản lý liên quan
-
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/9698e195-4b82-46b6-a32d-554054ac7b9b)
 
 
 
