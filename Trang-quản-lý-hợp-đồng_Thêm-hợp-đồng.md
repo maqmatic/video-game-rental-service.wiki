@@ -39,10 +39,6 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
   
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/caca87da-b476-4d67-a8b0-5ec9439bea59)
 
-  * Điều khoản
-    
-    Admin có thể ấn vào xem chi tiết để xem chi tiết cũng như chỉnh sửa nội dung hợp đồng
-
   * Tình trạng hợp đồng
 
     Admin có thể tick vào checkbox để chọn tình trạng hợp đồng
