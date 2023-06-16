@@ -1,6 +1,6 @@
 # Thiết kế giao diện trang sửa game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/6ed24b11-0911-4ce9-a865-c9ee0d2eb5b5)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/1a68cf2c-0aa4-4776-a0c1-5c60ce90150b)
 
 # Các thành phần chính:
 
@@ -10,7 +10,7 @@
 
 ## Biểu mẫu sửa game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/d2015209-7a6a-4d0d-a717-8ffc1419e2f0)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/abd4fefe-a13b-48b4-a0ca-c3e08ca5b035)
 
 Hiển thị một biểu mẫu với các trường thông tin cần thiết để Admin nhập thông tin game mới. Các trường thông tin bao gồm:
 
@@ -64,11 +64,15 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
 
   Admin có thể thực hiện thay đổi bằng cách thay đổi thông tin trong ô Thẻ
 
+* Esrb Rating
+
+  Admin có thể thay đổi điểm rating bằng cách thay đổi thông tin trong ô Esrb Rating
+
 * Mô tả
   
   Admin có thể thực hiện chỉnh sửa bằng cách thay đổi thông tin trong ô Mô tả
 
-Sau khi đã thực hiện xong việc chỉnh sửa, Admin có thể click vào nút "Xác nhận" để hệ thống lưu thay đổi, hoặc ấn "Hủy" để hoàn tác những thay đổi vừa thực hiện 
+Sau khi đã thực hiện xong việc chỉnh sửa, Admin có thể click vào nút "Xác nhận" để hệ thống lưu thay đổi, hoặc ấn "Hủy" để hoàn tác những thay đổi vừa thực hiện, sau khi ấn "Hủy", trang web sẽ quay trở lại trang quản lí game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/2f645954-998e-4eea-a631-c2d585231541)
 
