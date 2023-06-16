@@ -1,6 +1,6 @@
 # Thiết kế giao diện trang thêm game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/1458d481-e3dd-4c62-b73f-754e93ee91ca)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/85cf528d-4929-4226-8bf6-f6b43ad260cb)
 
 # Các thành phần chính:
 
@@ -10,7 +10,7 @@
 
 ## Biểu mẫu thêm game
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/ab6aba9c-a605-4e6a-8434-9bc7655eb5a3)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/763ba518-e75e-47e3-a922-fa13d045520e)
 
 Hiển thị một biểu mẫu với các trường thông tin cần thiết để Admin nhập thông tin game mới. Các trường thông tin bao gồm:
 
@@ -56,13 +56,21 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
 
   Các thẻ dùng để phân loại game vào các nhóm có thể là Phổ biến nhất, Nổi bật, Mới, Sắp ra mắt (Có thể chọn một hoặc không chọn) 
 
+* Esrb Rating
+
+  Ô này dùng để nhập Esrb rating của game
+
 * Mô tả
   
   Mô tả của game muốn thêm sẽ được điền vào ô mô tả
 
 Sau khi điền đầy đủ các trường thông tin, Admin có thể click vào nút "Thêm" để hoàn thành việc thêm game vào hệ thống, game sẽ được thêm vào database
 
-Để hủy bỏ việc thêm game, Admin có thể click vào nút "Hủy" 
+Khi game được thêm thành công, một thông báo sẽ hiện lên để thông báo về việc thêm game thành công 
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/04bfaeac-0f68-4325-aa6b-45679bf412cb) 
+
+Để hủy bỏ việc thêm game, Admin có thể click vào nút "Hủy", trang web sẽ trở lại trang quản lí game
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/6280a609-68db-4a23-8410-7dbc929d8572)
 
