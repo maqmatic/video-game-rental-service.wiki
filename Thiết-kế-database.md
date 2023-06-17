@@ -1,6 +1,6 @@
 # Class diagram biểu diễn database (MongoDB denormalized + normalized)
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/414f5a1b-0285-494d-b487-e0d4aa52d250)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/6142345c-73e3-4bf9-a419-e748e512eef2)
 
 _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 
