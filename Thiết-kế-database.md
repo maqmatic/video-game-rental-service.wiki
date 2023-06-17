@@ -43,7 +43,8 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | Status | String | Trạng thái của contract. Ví dụ: "Active", "Pending", "Completed"... |
 | CustomerInfo | Customer | Thông tin của khách hàng thuê game. |
 | StartDate | Date | Ngày contract bắt đầu có hiệu lực. |
-| EndDate | Date | Ngày contract hết hạn. |
+| EndDate | Date | Ngày contract hết hạn. Sẽ được tự động tính dựa vào RentalDuration. |
+| RentalDuration | Int | Thời hạn thuê game. |
 | PaymentMethod | String | Phương thức thanh toán. |
 | ShipmentMethod | String | Phương thức nhận game. |
 | ShippingFee | Decimal | Phí vận chuyển đối với phương thức giao game tận nhà. |
