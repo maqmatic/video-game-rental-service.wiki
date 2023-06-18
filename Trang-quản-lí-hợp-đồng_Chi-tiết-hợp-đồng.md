@@ -1,8 +1,8 @@
-# trang quản lý hợp đồng_Chi tiết hợp đồng
+# Trang quản lý hợp đồng_Chi tiết hợp đồng
 
 # Thiết kế giao diện trang quản lý hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/8d93a4a5-b03c-41e2-8313-bdb9488e3e5c)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/e2c1c781-cfe6-4c65-b133-fc18643de781)
 
 # Các thành phần chính
 
@@ -12,19 +12,24 @@
 
 ## Khu vực thông tin hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/3742dd6a-b9aa-487c-b52b-83099ede0a02)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/40edfa08-e013-4aab-a45d-60e4dcd3e2f8)
 
 Các thông tin được hiển thị bao gồm:
   * ID hợp đồng
-  * Tên hợp đồng
   * Tên game được thuê
   * Tên người thuê
   * Email người thuê
   * SĐT người thuê
+  * Địa chỉ người thuê
   * Ngày thuê
   * Ngày hết hạn
-  * Điều khoản hợp đồng
   * Trạng thái hợp đồng
+  * Phương thức nhận game
+  * Phương thức thanh toán
+  * Phí trễ
+  * Phí vận chuyển
+  * Tổng tiền
+ 
 
 
 
