@@ -1,6 +1,6 @@
 # Thiết kế gioa diện trang thêm hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/729e16d7-4560-4fdb-93db-74c17729730e)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/5eb11236-1fb2-439f-b7e5-afab0cf5f828)
 
 # Các thành phần chính
 
@@ -10,7 +10,8 @@
 
 ## Biểu mẫu thêm hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/5a5a8cdf-818f-4d62-bd00-7a2da1de8148)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/71c80e14-1122-4bfc-9070-2decacdf4abf)
+
 
 Hiển thị một biểu mẫu với các trường thông tin cần thiết để Admin nhập thông tin hợp đồng mới. Các trường thông tin bao gồm:
 
