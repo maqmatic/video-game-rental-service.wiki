@@ -1,6 +1,7 @@
 # Thiết kế giao diện trang sửa hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/319d7643-4650-4661-963f-c2f51203953c)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/ca87dc95-08eb-49e1-bd54-4681c5500f1b)
+
 
 # Các thành phần chính:
 
@@ -10,13 +11,10 @@
 
 ## Biểu mẫu sửa hợp đồng
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/214a4d9f-39f5-4695-8d20-eb0afe847f9d)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/ad17c7c1-c004-45d6-b951-1a4853ac7242)
+
 
 Hiển thị một biểu mẫu với các trường thông tin cần thiết để Admin sửa hợp đồng. Các trường thông tin bao gồm:
-
-* Tên hợp đồng
-
-    Admin có thể sửa tên hợp đồng vào ô Tên hợp đồng
 
   * Tên Game được thuê
 
@@ -33,20 +31,32 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
   * SĐT người thuê
 
     Admin có thể sửa SĐT người thuê vào ô SĐT
-  
-  * Ngày thuê và ngày hết hạn
 
-    Admin có thể click vào biểu tượng quyển lịch để thay đổi ngày thuê và ngày hết hạn 
+  * Địa chỉ người thuê
+
+    Admin có thể sửa địa chỉ người thuê vào ô địa chỉ
+  
+  * Ngày thuê
+
+    Admin có thể click vào biểu tượng quyển lịch để thay đổi ngày thuê
   
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/caca87da-b476-4d67-a8b0-5ec9439bea59)
 
-  * Điều khoản
-    
-    Admin có thể ấn vào xem chi tiết để xem chi tiết cũng như chỉnh sửa nội dung hợp đồng
+  * Kỳ hạn
+
+   Admin có thể chọn kỳ hạn số ngày thuê để thay đổi, ngày kết thúc sẽ được tự động cập nhật = ngày thuê + kỳ hạn
+  
+ * Phương thức thanh toán
+
+   Admin có thể tick chọn một trong các phương thức thanh toán để thay đổi
+  
+  * Phương thức nhận game
+
+   Admin có thể tick chọn một trong các phương thức nhận game để thay đổi
 
   * Tình trạng hợp đồng
 
-    Admin có thể tick vào checkbox để thay đổi tình trạng hợp đồng
+    Admin có thể tick vào checkbox để thay đổi tình trạng hợp đồng 
 
 Sau khi điền đầy đủ các trường thông tin, Admin có thể click vào nút "Xác nhận" để hoàn thành việc thay đổi hợp đồng.
 
