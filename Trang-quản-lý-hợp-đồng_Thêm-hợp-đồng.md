@@ -18,7 +18,6 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
   * Game được thuê
 
     Để nhập game được thuê, admin có thể:
-       * Nhập trực tiếp gameId
        * Nhập thông tin game muốn tìm vào ô input, lúc này ô input có chức năng tương tự [thanh tìm kiếm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-thanh-t%C3%ACm-ki%E1%BA%BFm), admin chọn game muốn thêm
 
   * Tên người thuê 
