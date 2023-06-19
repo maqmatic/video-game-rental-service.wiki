@@ -59,6 +59,17 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | Email | String | |
 | Address | String | |
 
+## Account - Document
+| Trường | Kiểu dữ liệu | Mô tả |
+| ------ | ------------ | ----- |
+| Id | ObjectId | Id riêng của document. |
+| Role | String | Vai trò của tài khoản người dùng. Có thể là "User" hoặc "Admin". |
+| UserName | String | Tên tài khoản. |
+| Password | String | Mật khẩu đăng nhập của tài khoản. |
+| Email | String | Tên email đăng nhập của tài khoản. |
+| ContractIds | Array | Danh sách các Id của hợp đồng liên kết với tài khoản. |
+| Points | Float | Điểm tích lũy của tài khoản. |
+
 <!--
 Database được biểu diễn bằng UML class diagram, bao gồm 3 mô hình dữ liệu:
 * Account
