@@ -87,3 +87,7 @@
        * [Xóa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_X%C3%B3a-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
        * [Sửa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_S%E1%BB%ADa-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
 
+# API
+* ## Games
+* ## Contracts
+* ## Accounts
