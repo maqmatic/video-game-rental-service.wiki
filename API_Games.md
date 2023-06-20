@@ -1,7 +1,7 @@
 ## Truy xuất games từ database
 Gửi GET request đến endpoint `/api/games` sẽ được trả về danh sách các `Game` documents.
 
-Có thể gửi GET request kèm theo truy vấn `sort` (sắp xếp), `filter` (lọc), `page` (số trang) và `pageSize` (kích thước trang, hay số lượng kết quả có thể hiển thị ở 1 trang). Ví dụ:
+Có thể gửi GET request kèm theo truy vấn `sorts` (sắp xếp), `filters` (lọc), `page` (số trang) và `pageSize` (kích thước trang, hay số lượng kết quả có thể hiển thị ở 1 trang). Ví dụ:
 ```
 GET /api/games
 
