@@ -40,7 +40,7 @@ Các game có giá trị thuộc tính khớp với nhãn lọc đã chọn sẽ
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/43c68ffd-9e78-4763-bef2-450402d4225c)
 
-Các nhãn lọc sau khi được chọn sẽ được hiển thị ở đây.
+Các nhãn lọc sau khi được chọn sẽ được hiển thị ở đây. Mỗi thuộc tính lọc chỉ hiển thị trên 1 nhãn lọc
 
 Các game có thuộc tính khớp với các nhãn lọc này sẽ được hiển thị trong [danh sách game](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-game_Khu-v%E1%BB%B1c-danh-s%C3%A1ch-game).
 
