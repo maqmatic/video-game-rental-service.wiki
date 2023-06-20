@@ -24,8 +24,8 @@ Contract có thể được tìm kiếm bằng cách gửi GET request đến en
 Ví dụ: 
 
 `GET /api/contracts/search?searchTerm=Chung` khi đó hệ thống sẽ tìm kiếm Contract theo từng trường hợp trên:
-- Trả về danh sách các Contract của Game có `Title` chứa Chung.
-- Trả về danh sách các Contract của Account mà Account có `Username` chứa Chung.
+- Trả về danh sách các Contract của Game có `Title` chứa "Chung".
+- Trả về danh sách các Contract của Account mà Account có `Username` chứa "Chung".
 - Tương tự như trên cho `CustomerInfo`. Lưu ý cần tìm kiếm theo 4 trường `Name`, `Email`, `Address` và `PhoneNumber`.
 
 Ngoài ra, cũng có thể sử dụng truy vấn `sorts`, `filters`, `page` và `pageSize` tương tự như trên để nối vào truy vấn `searchTerm` để có thể lọc hoặc sắp xếp kết quả tìm kiếm.
