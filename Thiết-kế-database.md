@@ -5,20 +5,20 @@
 _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 
 ## Game - Document
-| Trường | Kiểu dữ liệu | Mô tả |
-| ------ | ------------ | ----- |
-| Id | ObjectId | Id riêng của document. |
-| Title | String | Tiêu đề của game. |
-| Genre | Array | Mảng bao gồm các thể loại của game. Ví dụ, Genre: [ "Action", "Adventure" ] |
-| Platform | String | Nền tảng của game. |
-| Explore | Array | Mảng bao gồm các nhãn khám phá của game. Ví dụ, Explore: [ "Most popular", "New release" ] |
-| ReleaseDate | Date | Ngày phát hành của game. |
-| Developer | Array | Nhà phát triển của game, có thể có nhiều hơn 1. |
-| Publisher | String | Nhà phát hành của game. |
-| Description | String | Phần mô tả của game. |
-| ESRBRating | String | Đánh giá ESRB của game. |
-| Media | GameMedia (Array) | Subdocument chứa các media của game như trailers, screenshots. |
-| Price | RentPrice | Giá thuê của game tương ứng với thời hạn thuê. |
+| Trường | Kiểu dữ liệu | Nullable | Mô tả |
+| ------ | ------------ | -------- | ----- |
+| Id | ObjectId | ✅ | Id riêng của document. MongoDB sẽ tự động tạo nếu null. |
+| Title | String | ❌ | Tiêu đề của game. |
+| Genre | Array | ❌ | Mảng bao gồm các thể loại của game. Ví dụ, Genre: [ "Action", "Adventure" ] |
+| Platform | String | ❌ | Nền tảng của game. |
+| Explore | Array | ✅ | Mảng bao gồm các nhãn khám phá của game. Ví dụ, Explore: [ "Most popular", "New release" ] |
+| ReleaseDate | Date | ❌ | Ngày phát hành của game. |
+| Developer | Array | ❌ | Nhà phát triển của game, có thể có nhiều hơn 1. |
+| Publisher | String | ❌ | Nhà phát hành của game. |
+| Description | String | ✅ | Phần mô tả của game. |
+| ESRBRating | String | ❌ | Đánh giá ESRB của game. |
+| Media | GameMedia (Array) | ❌ | Subdocument chứa các media của game như trailers, screenshots. |
+| Price | RentPrice | ❌ | Giá thuê của game tương ứng với thời hạn thuê. |
 
 - ### GameMedia - Subdocument (_Có thể thay đổi_)
 | Trường | Kiểu dữ liệu | Mô tả |
