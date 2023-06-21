@@ -31,4 +31,13 @@ Trong trường hợp tìm thấy game. Danh sách game sẽ được hiễn th�
 - Một thẻ game (có thể click): Bao gồm hình ảnh của game, khi click vào người dùng sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
 - Một dòng tiêu đề game (có thể click): Bao gồm một link (là tên của game), khi click vào link sẽ được dẫn tới trang thông tin chi tiết của đối tượng game đó.
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/97494260/7f7b992f-0fb0-476a-a0e5-8a75739bbebe)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/0a124741-bfb1-4ffd-9b93-da4c69ed7501)
+
+Số lượng thẻ game tối đa hiển thị trên 1 trang là 24 thẻ
+
+Ấn vòa mũi tên bên phải để chuyển sang trang tiếp theo (Nếu người dùng đang ở trang cuối cùng, khi ấn vào mũi tên bên phải người dùng sẽ không được chuyển hướng tới trang khác) và ấn vào mũi tên bên trái để trở về trang trước đó (Nếu người dùng đang ở trang đầu tiên, khi ấn vào mũi tên bên trái, người dùng sẽ không được chuyển hướng tới trang khác) 
+
+Text thể hiện số trang hiện tại được hiển thị góc dưới bên phải trang
+
+
+
