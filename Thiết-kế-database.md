@@ -20,44 +20,44 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | Media | GameMedia (Array) | ❌ | Subdocument chứa các media của game như trailers, screenshots. |
 | Price | RentPrice | ❌ | Giá thuê của game tương ứng với thời hạn thuê. |
 
-- ### GameMedia - Subdocument (_Có thể thay đổi_)
-| Trường | Kiểu dữ liệu | Mô tả |
-| ------ | ------------ | ----- |
-| Type | String | |
-| URL | String | |
-| Caption | String | |
+- ### GameMedia - Subdocument
+| Trường | Kiểu dữ liệu | Nullable | Mô tả |
+| ------ | ------------ | -------- | ----- |
+| Type | String | ❌ | Loại media của game. Có thể là image hoặc video. |
+| URL | String | ❌ | URL dẫn đến nguồn của media. Có thể lấy từ các nguồn trên mạng như Steam, Epic games... |
+| Caption | String | ✅ | Mô tả ngắn gọn, có thể không có. |
 
-- ### RentPrice - Subdocument (_Có thể thay đổi_)
-| Trường | Kiểu dữ liệu | Mô tả |
-| ------ | ------------ | ----- |
-| ThreeDays | Decimal | |
-| SevenDays | Decimal | |
-| FourteenDays | Decimal | |
-| ThirtyDays | Decimal | |
+- ### RentPrice - Subdocument
+| Trường | Kiểu dữ liệu | Nullable | Mô tả |
+| ------ | ------------ | -------- | ----- |
+| ThreeDays | Decimal | ❌ | Giá thuê 3 ngày. |
+| SevenDays | Decimal | ❌ | Giá thuê 7 ngày. |
+| FourteenDays | Decimal | ❌ | Giá thuê 14 ngày. |
+| ThirtyDays | Decimal | ❌ | Giá thuê 30 ngày. |
 
 ## Contract - Document
-| Trường | Kiểu dữ liệu | Mô tả |
-| ------ | ------------ | ----- |
-| Id | ObjectId | Id riêng của document. |
-| GameId | ObjectId | Id riêng của game document. |
-| Status | String | Trạng thái của contract. Ví dụ: "Active", "Pending", "Completed"... |
-| CustomerInfo | Customer | Thông tin của khách hàng thuê game. |
-| StartDate | Date | Ngày contract bắt đầu có hiệu lực. |
-| EndDate | Date | Ngày contract hết hạn. Sẽ được tự động tính dựa vào RentalDuration. |
-| RentalDuration | Int | Thời hạn thuê game. |
-| PaymentMethod | String | Phương thức thanh toán. |
-| ShipmentMethod | String | Phương thức nhận game. |
-| ShippingFee | Decimal | Phí vận chuyển đối với phương thức giao game tận nhà. |
-| LateFee | Decimal | Phí trễ hạn. Được tính bằng cách lấy ngày hiện tại trừ cho EndDate và nhân với một số tiền không đổi. |
-| TotalCost | Decimal | Tổng số tiền phải trả cho contract. (ShippingFee + RentPrice.xxxDays) |
+| Trường | Kiểu dữ liệu | Nullable | Mô tả |
+| ------ | ------------ | -------- | ----- |
+| Id | ObjectId | ✅ | Id riêng của document. MongoDB sẽ tự động tạo nếu null. |
+| GameId | ObjectId | ❌ | Id riêng của game document. |
+| Status | String | ❌ | Trạng thái của contract. Ví dụ: "Active", "Pending", "Completed"... |
+| CustomerInfo | Customer | ❌ | Thông tin của khách hàng thuê game. |
+| StartDate | Date | ❌ | Ngày contract bắt đầu có hiệu lực. |
+| EndDate | Date | ❌ | Ngày contract hết hạn. Sẽ được tự động tính dựa vào RentalDuration. |
+| RentalDuration | Int | ❌ | Thời hạn thuê game. |
+| PaymentMethod | String | ❌ | Phương thức thanh toán. |
+| ShipmentMethod | String | ❌ | Phương thức nhận game. |
+| ShippingFee | Decimal | ✅ | Phí vận chuyển đối với phương thức giao game tận nhà. |
+| LateFee | Decimal | ✅ | Phí trễ hạn. Được tính bằng cách lấy ngày hiện tại trừ cho EndDate và nhân với một số tiền không đổi. |
+| TotalCost | Decimal | ✅ | Tổng số tiền phải trả cho contract. (ShippingFee + RentPrice.xxxDays) |
 
 - ### Customer - Subdocument
-| Trường | Kiểu dữ liệu | Mô tả |
-| ------ | ------------ | ----- |
-| Name | String | |
-| PhoneNumber | String | |
-| Email | String | |
-| Address | String | |
+| Trường | Kiểu dữ liệu | Nullable | Mô tả |
+| ------ | ------------ | -------- | ----- |
+| Name | String | ❌ | Tên khách hàng. |
+| PhoneNumber | String | ❌ | Số điện thoại của khách hàng. |
+| Email | String | ❌ | Địa chỉ email của khách hàng. |
+| Address | String | ❌ | Đỉa chỉ của khách hàng. |
 
 ## Account - Document
 | Trường | Kiểu dữ liệu | Mô tả |
