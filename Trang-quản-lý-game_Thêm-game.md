@@ -19,6 +19,20 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
   Admin click vào dấu cộng để tiến hành thêm Thumbnail cho game muốn thêm 
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/32bfa9ca-72a3-4231-b0ee-fbc90394d5d0)
+ 
+  Khi click vào dấu cộng, một form thêm media sẽ hiện lên 
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/f4fa5f00-1816-4e66-bbb6-35412ad93ef4)
+ 
+  Form media sẽ gồm tiêu đề và 3 trường thông tin:
+
+   Type: loại media, có 2 giá trị là image và video, admin có thể chọn bằng cách ấn vào để hiển thị 1 dropdown gồm 2 lựa chọn
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/99972405/458059e5-1e55-42f0-b640-186e46ab8301)
+  
+   URL: tại đây admin sẽ nhập đường dẫn tới hình ảnh hoặc video mình muốn thêm vào
+
+   Caption: Caption sẽ là lời chú thích cho ảnh hoặc video
 
 * Ảnh/Video 
 
