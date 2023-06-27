@@ -1,6 +1,6 @@
 # Class diagram biểu diễn database (MongoDB denormalized + normalized)
 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/99fbf34e-fddc-45e5-98b5-bdd7d1a9df4c)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/12e14be5-b61c-40c0-8b7b-c19f7fe108f8)
 
 _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 
@@ -17,6 +17,7 @@ _**Lưu ý**: Có thể thay đổi trong quá trình phát triển._
 | Publisher | String | ❌ | Nhà phát hành của game. |
 | Description | String | ✅ | Phần mô tả của game. |
 | ESRBRating | String | ❌ | Đánh giá ESRB của game. |
+| BoxArt | String | ❌ | Box art của game (sẽ khác nhau đối với từng nền tảng). |
 | Media | GameMedia (Array) | ❌ | Subdocument chứa các media của game như trailers, screenshots. |
 | Price | RentPrice | ❌ | Giá thuê của game tương ứng với thời hạn thuê. |
 
