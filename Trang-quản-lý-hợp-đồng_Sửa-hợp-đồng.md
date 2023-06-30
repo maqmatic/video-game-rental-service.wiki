@@ -18,7 +18,7 @@ Hiển thị một biểu mẫu với các trường thông tin cần thiết đ
 
   * Tên Game được thuê
 
-    Admin có thể sửa tên game được thuê vào ô Game
+    Admin có thể sửa tên game được thuê vào ô Game, ô Game hoạt động như [thanh tìm kiếm](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-t%C3%ACm-ki%E1%BA%BFm-game_Khu-v%E1%BB%B1c-thanh-t%C3%ACm-ki%E1%BA%BFm)
 
   * Tên người thuê 
 
