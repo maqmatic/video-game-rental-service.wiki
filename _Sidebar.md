@@ -90,4 +90,5 @@
 # API/Backend
 * ## [Games](https://github.com/qvan7um/video-game-rental-service/wiki/API_Games)
 * ## [Contracts](https://github.com/qvan7um/video-game-rental-service/wiki/API_Contracts)
+  * ### [Trạng thái](https://github.com/qvan7um/video-game-rental-service/wiki/API_Contracts_Status)
 * ## Accounts
