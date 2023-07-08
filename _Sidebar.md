@@ -7,6 +7,7 @@
 * ## [Sơ đồ use case](https://github.com/qvan7um/video-game-rental-service/wiki/S%C6%A1-%C4%91%E1%BB%93-use-case)
 * ## [Thiết kế database](https://github.com/qvan7um/video-game-rental-service/wiki/Thi%E1%BA%BFt-k%E1%BA%BF-database)
 * ## [Các màn hình chính](https://github.com/qvan7um/video-game-rental-service/wiki/C%C3%A1c-m%C3%A0n-h%C3%ACnh-ch%C3%ADnh)
+# ** [Hợp đồng thuê game (contract)](https://github.com/qvan7um/video-game-rental-service/wiki/H%E1%BB%87-th%E1%BB%91ng_Contracts)
 
 # UI/UX
 * ## User
@@ -87,8 +88,7 @@
        * [Xóa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_X%C3%B3a-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
        * [Sửa hợp đồng](https://github.com/qvan7um/video-game-rental-service/wiki/Trang-qu%E1%BA%A3n-l%C3%BD-h%E1%BB%A3p-%C4%91%E1%BB%93ng_S%E1%BB%ADa-h%E1%BB%A3p-%C4%91%E1%BB%93ng)
 
-# API/Backend
+# API
 * ## [Games](https://github.com/qvan7um/video-game-rental-service/wiki/API_Games)
 * ## [Contracts](https://github.com/qvan7um/video-game-rental-service/wiki/API_Contracts)
-  * ### [Trạng thái](https://github.com/qvan7um/video-game-rental-service/wiki/API_Contracts_Status)
 * ## Accounts
