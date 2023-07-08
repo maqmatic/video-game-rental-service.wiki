@@ -7,7 +7,7 @@
 * ## [Sơ đồ use case](https://github.com/qvan7um/video-game-rental-service/wiki/S%C6%A1-%C4%91%E1%BB%93-use-case)
 * ## [Thiết kế database](https://github.com/qvan7um/video-game-rental-service/wiki/Thi%E1%BA%BFt-k%E1%BA%BF-database)
 * ## [Các màn hình chính](https://github.com/qvan7um/video-game-rental-service/wiki/C%C3%A1c-m%C3%A0n-h%C3%ACnh-ch%C3%ADnh)
-# ** [Hợp đồng thuê game (contract)](https://github.com/qvan7um/video-game-rental-service/wiki/H%E1%BB%87-th%E1%BB%91ng_Contracts)
+* ## [Hợp đồng thuê game (contract)](https://github.com/qvan7um/video-game-rental-service/wiki/H%E1%BB%87-th%E1%BB%91ng_Contracts)
 
 # UI/UX
 * ## User
