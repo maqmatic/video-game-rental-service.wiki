@@ -1,3 +1,4 @@
+Contract là hợp đồng thuê game của GameRental. Khi thuê một game, một contract tương ứng sẽ được tạo ra trong hệ thống. Nó sẽ đóng vai trò vừa là đơn đặt thuê game vừa là "hóa đơn" sau khi thuê game xong, tất cả nhờ vào trang thái (status) của contract.
 ## Các trạng thái của contract
 Gồm có 5 trạng thái:
 * **Pending**
