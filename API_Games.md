@@ -12,6 +12,7 @@ GET /api/games
 ```
 * `sorts` có thể sắp xếp theo:
   * `popularity`: Mức độ phổ biến, được xác định dựa trên số lượng `Contract` thuê cùng một `Game`.
+  * `releaseDate`
 * `filters` có thể lọc theo:
   * `genre`
   * `platform`
