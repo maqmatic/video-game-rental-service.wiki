@@ -1,4 +1,5 @@
 ## Truy xuất games từ database
+### Truy xuất tất cả các games
 Gửi GET request đến endpoint `/api/games` sẽ được trả về danh sách các `Game` documents.
 
 Có thể gửi GET request kèm theo truy vấn `sorts` (sắp xếp), `filters` (lọc), `page` (số trang) và `pageSize` (kích thước trang, hay số lượng kết quả có thể hiển thị ở 1 trang). Ví dụ:
@@ -18,6 +19,9 @@ GET /api/games
   * `platform`
   * `developer`
   * `publisher`
+
+### Truy xuất game dựa trên Id của game đó
+Gửi GET request đến endpoint `/api/game/<id>`, trong đó `<id>` là Id của `Game`.
 
 ## Tìm kiếm game theo title
 Gửi GET request đến endpoint `api/games/search` kèm theo truy vấn `searchTerm`. Ví dụ: `GET /api/games/search?searchTerm=god` sẽ được trả về một danh sách bao gồm các games có chứa "god" trong `Title`.
