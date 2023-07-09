@@ -38,3 +38,11 @@ Sửa game bằng cách gửi PUT request đến endpoint `/api/contract/update/
 
 ## Xóa contract
 Xóa contract bằng cách gửi DELETE request đến endpoint `/api/contract/delete/{id}`, trong đó `{id}` là `Id` của contract muốn xóa khỏi database.
+
+## Đánh dấu contract là hoàn thành (Completed)
+
+Để đánh dấu contract là hoàn thành gửi UPDATE request đến endpoint `/api/contract/complete/{id}`, trong đó `{id}` là `Id` của contract muốn đánh dấu là Completed.
+
+## Đánh dấu contract là đã hủy (Canceled)
+
+Để đánh dấu contract là đã hủy gửi Update request đến endpoint `/api/contract/cancel/{id}`, trong đó `{id}` là `Id` của contract muốn đánh dấu là Canceled.
