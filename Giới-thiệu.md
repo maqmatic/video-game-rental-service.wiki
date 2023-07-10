@@ -4,8 +4,8 @@ GameRental là dịch vụ cho thuê video game trên các nền tảng khác nh
 
 # Công nghệ sử dụng
 * ASP.NET Core
-  * React SPA
-* MongoDB
+* React + Node.js
+* MongoDB Atlas
 
 # Thành viên nhóm
 * Mai Anh Quân - 21520411
