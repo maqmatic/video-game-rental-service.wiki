@@ -8,7 +8,7 @@ GameRental là dịch vụ cho thuê video game trên các nền tảng khác nh
 * MongoDB Atlas
 
 # Thành viên nhóm
-* Mai Anh Quân - 21520411
-* Đỗ Thành Nhân - 21522400
-* Lê Văn Quân - 21522491
-* Trần Thanh Sơn - 21522558
+* Mai Anh Quân ([qvan7um](https://github.com/qvan7um)) - 21520411
+* Đỗ Thành Nhân ([ThanhNhan411](https://github.com/ThanhNhan411)) - 21522400
+* Lê Văn Quân ([levanquan21522491](https://github.com/levanquan21522491)) - 21522491
+* Trần Thanh Sơn ([SonThanh791](https://github.com/SonThanh791)) - 21522558
