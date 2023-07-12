@@ -1,20 +1,28 @@
 # Thiết kế giao diện trang dashboard
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/3f9f08a6-86dc-4cbe-b6f1-eb2dedbfd73f)
 
-# Các thành phần chính 
-## Lịch thời gian hiện tại
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/a6ee780d-2be8-485e-af28-f9fac033a0ec)
-## Số lượt thuê của tháng 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/f80b7b22-772b-4c78-b0b7-3d241efec5a8)
-## Số game khả dụng
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/d96bec4e-3735-420c-bbd3-1253c091b7f4)
-## Lịch sử các hợp đồng thuê gần nhất 
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/50e4f8df-d276-4e05-9dce-b41936ab2377)
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/ec9fe107-bac1-47df-86d5-129ef438df0e)
 
-Giúp người quản lý có thể xem được các hợp đồng thuê gần đây và các thông tin cơ bản của hợp đồng
-## Doanh thu tháng
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/406e0026-29df-435a-8144-af09ca19af3d)
-## Biểu đồ thể hiện và so sánh doanh thu các tháng
-![image](https://github.com/qvan7um/video-game-rental-service/assets/127719218/3e5594f7-3f47-47fc-b4e6-c5fb49d3d49e)
+## Các thành phần chính 
+### Thanh điều hướng (Admin)
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/baf399a0-4bac-4d5a-9d2a-69ef27102798)
+
+### Danh sách game phổ biến nhất
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b9d2dbd9-60ed-4193-9dd5-e731a431ef23)
+
+### Dánh sách các contracts được tạo gần đây
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/abb4c41d-e19a-492b-9258-fab17140b81a)
+
+### Số lượng contracts theo status
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/c0df927a-2b49-41be-b4a5-2cfab660c7d0)
+
+* Số lượng contract có trạng thái là **Pending**/**Active**/**Completed**/**Overdue**/**Canceled**.
+
+### Doanh thu (theo quý/tháng)
+
+![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/beb8df08-1788-4d79-a7cd-13c9bcba80c9)
 
 
