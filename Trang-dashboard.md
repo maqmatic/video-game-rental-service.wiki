@@ -11,13 +11,13 @@
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/b9d2dbd9-60ed-4193-9dd5-e731a431ef23)
 
-Danh sách này sẽ hiện thị 10 game phổ biến nhất (dựa trên số lượng contracts)
+* Danh sách này sẽ hiện thị 10 game phổ biến nhất (dựa trên số lượng contracts)
 
 ### Dánh sách các contracts được tạo gần đây
 
 ![image](https://github.com/qvan7um/video-game-rental-service/assets/108073174/abb4c41d-e19a-492b-9258-fab17140b81a)
 
-Danh sách gồm các contract có ngày bắt đầu `StartDate` trong vòng 30 ngày.
+* Danh sách gồm các contract có ngày bắt đầu `StartDate` trong vòng 30 ngày.
 
 ### Số lượng contracts theo status
 
