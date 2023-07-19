@@ -19,4 +19,4 @@ Gồm có 5 trạng thái:
 * **Completed**
   * Nếu user trả lại game trước ngày kết thúc `EndDate` thì Admin sẽ thay đổi trạng thái contract thành "Completed".
 * **Canceled**
-  * Khi contract đang ở trạng thái "Active" (do hệ thống tự động cập nhật) nhưng trong thực tế, user vẫn chưa trả tiền và nhận game mặc dù `currentDate` đã trễ hơn `StartDate` thì Admin có thể hủy bỏ contract, và nó sẽ có trạng thái "Canceled".
+  * Khi contract đang ở trạng thái "Pending" (do hệ thống tự động cập nhật), admin có thể hủy bỏ contract, và nó sẽ có trạng thái "Canceled".
