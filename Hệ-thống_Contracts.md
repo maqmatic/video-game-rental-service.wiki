@@ -9,11 +9,13 @@ Gồm có 5 trạng thái:
 ### Các trạng thái do hệ thống tự động cập nhật dựa trên ngày hiện tại
 * **Pending**
   * Nếu ngày hiện tại `currentDate` sớm hơn ngày bắt đầu `StartDate` của contract thì nó sẽ ở trong trạng thái "Pending".
-* **Active**
-  * Nếu ngày hiện tại `currentDate` trễ hơn hoặc bằng ngày bắt đầu `StartDate` và sớm hơn hoặc bằng ngày kết thúc `EndDate` của contract thì nó sẽ có trạng thái "Active".
+* **Canceled**
+  * Nếu ngày hiện tại `currentDate` trễ hơn ngày bắt đầu `StartDate` và sớm hơn hoặc bằng ngày kết thúc `EndDate` của contract và khách hàng chưa đến nhận game (admin chưa nhấn vào nút "Activate") thì nó sẽ có trạng thái "Canceled".
 * **Overdue**
   * Nếu ngày hiện tại `currentDate` trễ hơn ngày kết thúc `EndDate` của contract thì nó sẽ có trạng thái "Overdue".
 ### Các trạng thái do Admin cập nhật
+* **Active**
+  * Nếu ngày hiện tại `curentDate` bằng với ngày bắt đầu `StartDate` thì Admin có thể kích hoạt (activate) contract và contract sẽ chuyển sang trạng thái "Active".
 * **Completed**
   * Nếu user trả lại game trước ngày kết thúc `EndDate` thì Admin sẽ thay đổi trạng thái contract thành "Completed".
 * **Canceled**
