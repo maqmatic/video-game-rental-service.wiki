@@ -46,3 +46,7 @@ Xóa contract bằng cách gửi DELETE request đến endpoint `/api/contract/d
 ## Đánh dấu contract là đã hủy (Canceled)
 
 Để đánh dấu contract là đã hủy gửi Update request đến endpoint `/api/contract/cancel/{id}`, trong đó `{id}` là `Id` của contract muốn đánh dấu là Canceled.
+
+## Kích hoạt contract (activate) chuyển trạng thái của contract thành Active
+
+Để kích hoạt contract gửi Update request đến endpoint `/api/contract/activate/{id}`, trong đó `{id}` là `Id` của contract muốn kích hoạt.
