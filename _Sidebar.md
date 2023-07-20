@@ -85,4 +85,3 @@
 # API
 * ## [Games](https://github.com/qvan7um/video-game-rental-service/wiki/API_Games)
 * ## [Contracts](https://github.com/qvan7um/video-game-rental-service/wiki/API_Contracts)
-* ## Accounts
